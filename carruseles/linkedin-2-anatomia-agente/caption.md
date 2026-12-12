@@ -1,22 +1,16 @@
-# Post LinkedIn — C2 · Anatomía de un agente de WhatsApp que vende
+# Post LinkedIn — C2 · Anatomía de un agente de WhatsApp que vende (6 slides)
 
-Un agente de WhatsApp que solo responde no es un agente de ventas.
+El bot de Daniel respondía todo y no vendía nada. (Ejemplo ilustrativo.)
 
-Uno que vende tiene siete piezas:
+Contestaba rápido, pero sonaba a robot y no preguntaba nada. Le faltaban piezas: calificar, agendar, recordar y dar seguimiento.
 
-→ Tono: habla como tu marca, no como un robot.
-→ Información: sabe precios, horarios, servicios y políticas.
-→ Calificación: pregunta lo necesario antes de pasar al cliente.
-→ Agenda: reserva citas, visitas o llamadas sin intervención.
-→ Recordatorio: confirma el día anterior.
-→ Traspaso: sabe cuándo pasar la conversación a una persona.
-→ Seguimiento: vuelve a escribir a quien no agendó.
+Al sumarlas, el chat dejó de ser una conversación y se volvió una cita.
 
-Cuando falta alguna, ahí es donde un chat se queda en conversación y no llega a venta.
+Un agente que vende tiene 7 piezas: tono, información, calificación, agenda, recordatorio, traspaso y seguimiento.
 
-¿Cuántas de estas 7 tiene tu WhatsApp hoy? Comenta AGENTE.
+¿Cuántas tiene tu WhatsApp hoy? Comenta AGENTE.
 
-#WhatsAppBusiness #AgentesDeIA #Ventas #Automatizacion #FunnelsLabs
+#WhatsAppBusiness #AgentesDeIA #SistemaDeVentas #Automatizacion #FunnelsLabs
 
 ## Primer comentario
-Dime en los comentarios cuál de las 7 piezas es la que más te falta hoy. Te digo por dónde empezar.
+Dime cuál de las 7 piezas es la que más te falta hoy. Te digo por dónde empezar.

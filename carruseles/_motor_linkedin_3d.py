@@ -53,13 +53,17 @@ def slide(s,i,n):
               f'<p class="sb" style="font-size:{s.get("ss",40)}px;max-width:{s.get("sw",560)}px">{md(s["sub"])}</p></div>')
         w=nwords(*[l[0] for l in s['lines']],s['sub'])
     elif t=='chat':
-        who='PACIENTE' if s['who']=='p' else 'AGENTE DE IA'
-        chip=f'<span class="chip">{html.escape(s["chip"])}</span>' if s.get('chip') else ''
-        cls=f'bub {s["who"]}'+(' it' if s.get('it') else '')
-        body=(f'<div class="blk" style="top:{top}px;width:900px"><div class="tag">{html.escape(s["label"])} · {who}</div></div>'
+        msgs=s.get('msgs') or [dict(who=s['who'],msg=s['msg'],chip=s.get('chip'),it=s.get('it'))]
+        bub=''
+        for x in msgs:
+            who='PACIENTE' if x['who']=='p' else 'AGENTE DE IA'
+            chip=f'<span class="chip">{html.escape(x["chip"])}</span>' if x.get('chip') else ''
+            cls=f'bub {x["who"]}'+(' it' if x.get('it') else '')
+            bub+=f'<div class="wh {x["who"]}">{who}</div><div class="{cls}">{chip}{md(x["msg"])}</div>'
+        body=(f'<div class="blk" style="top:{top}px;width:900px"><div class="tag">{html.escape(s["label"])}</div></div>'
               f'<div class="chat"><div class="hd"><div class="av">{LOGO}</div><div><b>{html.escape(s["clinic"])}</b><span>en línea</span></div></div>'
-              f'<div class="bd"><div class="{cls}">{chip}{md(s["msg"])}</div></div></div>')
-        w=nwords(s['label'],s.get('chip',''),s['msg'])
+              f'<div class="bd">{bub}</div></div>')
+        w=nwords(s['label'],*[(x.get('chip') or '')+' '+x['msg'] for x in msgs])
     elif t=='cta':
         body=(f'<div class="blk" style="top:{top}px;width:{s.get("w",640)}px">{head(s["lines"],s.get("hs",120))}<p class="sb" style="font-size:{s.get("ss",34)}px">{md(s.get("sub",""))}</p>'
               f'<div class="btn">{html.escape(s["btn"])}<i>{ARROW}</i></div></div>')
@@ -100,12 +104,13 @@ h1 span{display:inline-block}
 .chat .hd{display:flex;align-items:center;gap:20px;padding:28px 36px;background:#181c1a;border-bottom:2px solid rgba(255,255,255,.08);color:#fff}
 .chat .av{width:68px;height:68px;border-radius:50%;background:#222826;display:flex;align-items:center;justify-content:center;padding:15px;color:#B5FF2B}
 .chat .hd b{display:block;font-size:30px;font-weight:700}.chat .hd span{font-size:22px;color:#B5FF2B;font-weight:600}
-.chat .bd{padding:70px 40px 90px;display:flex;flex-direction:column;min-height:700px;justify-content:center}
-.bub{max-width:84%;padding:34px 40px;border-radius:34px;font-size:48px;font-weight:600;line-height:1.25;letter-spacing:-.015em}
+.chat .bd{padding:70px 40px 90px;display:flex;flex-direction:column;min-height:680px;justify-content:center}
+.bub{max-width:88%;padding:30px 36px;border-radius:34px;font-size:42px;font-weight:600;line-height:1.25;letter-spacing:-.015em}
 .bub.p{align-self:flex-start;background:#232827;border-bottom-left-radius:8px;color:#f2f2ec}
 .bub.a{align-self:flex-end;background:#B5FF2B;color:#0b0d0c;border-bottom-right-radius:8px}
 .bub .chip{display:block;font-size:26px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;opacity:.65;margin-bottom:10px}
 .bub.it{font-style:italic;font-weight:500}
+.wh{font-size:21px;font-weight:700;letter-spacing:.18em;color:#8b908a;margin:30px 0 12px}.wh.a{text-align:right}.wh:first-child{margin-top:0}
 @media print{body{background:none;padding:0;gap:0;display:block}.slide{margin:0}}
 '''
 def build(name, slides, base, limit=25):

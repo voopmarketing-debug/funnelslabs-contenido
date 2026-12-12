@@ -1,21 +1,16 @@
-# Post LinkedIn — C4 · Agencias: el servicio recurrente que les falta a tus clientes
+# Post LinkedIn — C4 · Agencias: el servicio recurrente (6 slides)
 
-Tus anuncios traen leads. Tus clientes no los atienden.
+Marcos hacía buenos anuncios y aun así perdía clientes. (Ejemplo ilustrativo.)
 
-Y cuando no atienden, pasa esto: el cliente culpa a los anuncios y cancela.
+Los leads llegaban, pero nadie los atendía a tiempo. El cliente culpó a los anuncios y canceló.
 
-Hay una forma de resolverlo y de crear un servicio nuevo en tu agencia:
+Entonces Marcos sumó un servicio: un agente de IA en el WhatsApp de cada cliente. Responde en segundos, califica y agenda, y él lo gestiona desde un solo panel.
 
-→ Un agente de IA en el WhatsApp de cada cliente.
-→ Responde en segundos, califica y agenda.
-→ Tú lo implementas y lo gestionas desde un solo panel.
-→ Lo cobras cada mes, como un servicio más.
-
-Más cierres para tu cliente significa más meses de retención para ti.
+Lo cobra cada mes. Más cierres para su cliente, más meses de retención para él.
 
 ¿Tienes una agencia? Escríbeme AGENCIA y te cuento cómo funciona.
 
-#Agencias #MarketingDigital #AgentesDeIA #IngresosRecurrentes #FunnelsLabs
+#Agencias #MarketingDigital #SistemaDeVentas #IngresosRecurrentes #FunnelsLabs
 
 ## Primer comentario
 Dueños de agencia: ¿qué porcentaje de los leads que generan para sus clientes se atiende en menos de 5 minutos? Me interesa saber qué ven en la práctica.

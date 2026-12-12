@@ -1,23 +1,16 @@
-# Post LinkedIn — C1 · Cuánto te cuesta no responder a tiempo
+# Post LinkedIn — C1 · Cuánto te cuesta no responder a tiempo (6 slides)
 
-Cada mensaje de WhatsApp sin respuesta es un cliente que le escribe a tu competencia.
+Este mes, Laura perdió US$1.350 sin saberlo. (Ejemplo ilustrativo.)
 
-Pero casi nadie sabe cuánto le cuesta. Haz esta cuenta (toma 1 minuto):
+Recibía 300 mensajes al mes. 90 se respondían tarde o nunca. Si 9 de esos clientes habrían comprado un producto de US$150, son US$1.350 que se quedaron en el camino.
 
-1️⃣ ¿Cuántos mensajes nuevos recibes al mes?
-2️⃣ ¿Cuántos se responden tarde o nunca?
-3️⃣ ¿Qué porcentaje de esos clientes compra?
-4️⃣ Multiplica por tu ticket.
+No fue el precio ni la publicidad. Fue la velocidad de respuesta.
 
-Un ejemplo ilustrativo: 300 mensajes, 30 % sin respuesta a tiempo (90), 10 % de esos compra (9 clientes), ticket de US$150 = US$1.350 al mes.
+Hoy, un agente de IA puede responder en segundos, 24/7, con el tono de tu marca.
 
-Haz la cuenta con tus números. Si el resultado te incomoda, el problema no es tu producto ni tu publicidad: es la velocidad de respuesta.
+¿Cuánto pierdes tú? Comenta AGENTE y te envío el kit para calcularlo.
 
-Un agente de IA responde en segundos, 24/7 y con el tono de tu marca.
-
-Comenta AGENTE y te envío el kit para empezar.
-
-#WhatsAppBusiness #VentasConIA #AgentesDeIA #Emprendedores #FunnelsLabs
+#WhatsAppBusiness #VentasConIA #SistemaDeVentas #Emprendedores #FunnelsLabs
 
 ## Primer comentario
-¿Cuántos mensajes se te quedan sin responder al mes? Cuéntame el número (aunque sea aproximado) y te ayudo a hacer la cuenta.
+¿Cuántos mensajes se te quedan sin responder al mes? Cuéntame el número, aunque sea aproximado, y te ayudo a hacer la cuenta.
