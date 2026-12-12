@@ -1,0 +1,59 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Banner animado — Funnels Labs</title><link rel="stylesheet" href="inter.css"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#222;padding:30px;font-family:"Inter",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+#bn{position:relative;overflow:hidden;width:1584px;height:396px;background:#060606;color:#fff}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(ellipse at 78% 45%,#000 0,transparent 72%);mask-image:radial-gradient(ellipse at 78% 45%,#000 0,transparent 72%);animation:drift 6s linear infinite}
+@keyframes drift{from{background-position:0 0}to{background-position:44px 0}}
+.glow{position:absolute;right:20px;top:-60px;width:760px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(181,255,43,.2),rgba(181,255,43,0) 62%);animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.75;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+.l{color:#B5FF2B}
+.lab{position:absolute;left:560px;top:48px;font-weight:700;font-size:15px;letter-spacing:.34em;text-transform:uppercase;color:#8d8d86;display:flex;align-items:center;gap:14px}
+.lab i{width:34px;height:1px;background:#B5FF2B;display:block}
+.lab svg{width:20px;height:21px}
+h1{position:absolute;left:560px;top:84px;font-weight:800;font-size:62px;line-height:1.0;letter-spacing:-.045em}
+.sub{position:absolute;left:560px;top:216px;font-weight:500;font-size:22px;color:#a3a39c}
+.url{position:absolute;left:560px;top:262px;display:inline-flex;border:1.5px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);border-radius:99px;padding:9px 20px;font-weight:600;font-size:18px;letter-spacing:.04em;color:#e9e9e2}
+/* flujo inferior */
+.flow{position:absolute;left:560px;width:560px;top:338px;height:40px}
+.flow .ln{position:absolute;left:8px;right:8px;top:9px;height:1.5px;background:rgba(255,255,255,.22)}
+.flow .fill{position:absolute;left:8px;top:9px;height:1.5px;width:0;background:#B5FF2B;box-shadow:0 0 12px #B5FF2B;animation:fill 6s linear infinite}
+@keyframes fill{0%{width:0}70%{width:536px}100%{width:536px}}
+.flow .n{position:absolute;top:1px;width:16px;height:16px;border-radius:50%;background:#060606;border:2px solid #cfcfc8;animation:node 6s linear infinite}
+.flow .n b{position:absolute;top:24px;left:50%;transform:translateX(-50%);font-weight:700;font-size:12px;letter-spacing:.24em;color:#9b9b94;white-space:nowrap}
+
+.flow .n1{left:0;animation:on1 6s linear infinite}.flow .n2{left:178px;animation:on2 6s linear infinite}.flow .n3{left:356px;animation:on3 6s linear infinite}.flow .n4{left:536px;animation:on4 6s linear infinite}
+
+@keyframes on1{0%{background:#B5FF2B;border-color:#B5FF2B}100%{background:#B5FF2B;border-color:#B5FF2B}}
+@keyframes on2{0%,22%{background:#060606;border-color:#cfcfc8}26%,100%{background:#B5FF2B;border-color:#B5FF2B}}
+@keyframes on3{0%,45%{background:#060606;border-color:#cfcfc8}49%,100%{background:#B5FF2B;border-color:#B5FF2B}}
+@keyframes on4{0%,68%{background:#060606;border-color:#cfcfc8}72%,100%{background:#B5FF2B;border-color:#B5FF2B;box-shadow:0 0 18px #B5FF2B}}
+.fade{position:absolute;inset:0;background:#060606;opacity:0;pointer-events:none;animation:fd 6s linear infinite}
+@keyframes fd{0%{opacity:.0}94%{opacity:0}97%{opacity:0}100%{opacity:0}}
+/* escena 3D */
+.st{position:absolute;right:30px;top:0;width:520px;height:396px;perspective:1100px;perspective-origin:50% 40%}
+.sc{position:absolute;left:170px;top:120px;width:190px;height:190px;transform-style:preserve-3d;transform:rotateX(64deg) rotateZ(-40deg)}
+.pl{position:absolute;inset:0;border-radius:20px;border:1.6px solid rgba(181,255,43,.75);background:linear-gradient(135deg,rgba(181,255,43,.26),rgba(181,255,43,.02) 70%);box-shadow:0 0 50px rgba(181,255,43,.22),inset 0 0 30px rgba(181,255,43,.1)}
+.pl.a{transform:translateZ(0);animation:fa 6s ease-in-out infinite}
+.pl.b{transform:translateZ(70px);animation:fb 6s ease-in-out infinite}
+.pl.c{transform:translateZ(140px);animation:fc 6s ease-in-out infinite}
+@keyframes fa{0%,100%{transform:translateZ(0)}50%{transform:translateZ(-10px)}}
+@keyframes fb{0%,100%{transform:translateZ(70px)}50%{transform:translateZ(82px)}}
+@keyframes fc{0%,100%{transform:translateZ(140px)}50%{transform:translateZ(160px)}}
+.core{position:absolute;left:68px;top:68px;width:54px;height:54px;border-radius:12px;background:linear-gradient(135deg,#eaffb3,#B5FF2B 60%,#6aa516);box-shadow:0 0 40px #B5FF2B,0 0 90px rgba(181,255,43,.6);transform:translateZ(76px);animation:cr 3s ease-in-out infinite}
+@keyframes cr{0%,100%{transform:translateZ(76px) scale(1)}50%{transform:translateZ(86px) scale(1.12)}}
+.pt{position:absolute;width:12px;height:12px;border-radius:50%;background:#B5FF2B;box-shadow:0 0 16px #B5FF2B;animation:fall 3s linear infinite}
+@keyframes fall{0%{transform:translateZ(200px);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateZ(-20px);opacity:0}}
+.ring{position:absolute;inset:-6px;border-radius:26px;border:1px solid rgba(181,255,43,.35);transform:translateZ(-30px)}
+.shadow{position:absolute;left:110px;top:320px;width:330px;height:60px;border-radius:50%;background:radial-gradient(ellipse,rgba(181,255,43,.35),transparent 70%);filter:blur(8px)}
+.hair{position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent,#B5FF2B,transparent);opacity:.8}
+</style></head><body>
+<div id="bn"><div class="grid"></div><div class="glow"></div>
+<div class="lab"><svg viewBox="0 0 60 64" fill="none" stroke="#B5FF2B" stroke-width="6" stroke-linecap="round"><rect x="4" y="4" width="52" height="16" rx="8"/><rect x="14" y="28" width="32" height="14" rx="7"/><circle cx="30" cy="55" r="5.5" fill="#B5FF2B" stroke="none"/></svg>Funnels Labs</div>
+<h1>Tu sistema de ventas,<br><span class="l">llave en mano.</span></h1>
+<div class="sub">Diseñado, montado y listo para vender.</div><div class="url">funnelslabs.app</div>
+<div class="flow"><div class="ln"></div><div class="fill"></div>
+<div class="n n1"><b>ATRAE</b></div><div class="n n2"><b>RESPONDE</b></div><div class="n n3"><b>AGENDA</b></div><div class="n n4"><b>CIERRA</b></div></div>
+<div class="st"><div class="shadow"></div><div class="sc"><div class="ring"></div><div class="pl a"></div><div class="pl b"></div><div class="pl c"></div><div class="core"></div>
+<div class="pt" style="left:104px;top:104px;animation-delay:0s"></div><div class="pt" style="left:60px;top:120px;animation-delay:-.75s"></div><div class="pt" style="left:140px;top:90px;animation-delay:-1.5s"></div><div class="pt" style="left:110px;top:140px;animation-delay:-2.25s"></div></div></div>
+<div class="hair"></div></div>
+</body></html>
