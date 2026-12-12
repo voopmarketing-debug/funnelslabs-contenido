@@ -16,4 +16,4 @@ S=[
       img=P('laptop-movil',pos=dict(left='0px',bottom='0px',width='1080px',height='790px'),feather='t')),
  dict(t='cta',theme='dark',top=210,hs=116,w=640,lines=[('¿CUÁNTAS TIENE',W),('TU WHATSAPP',A),('HOY?',W)],sub='Comenta **AGENTE**.',btn='Comenta AGENTE',img=ARCO),
 ]
-build('Anatomía de un agente de WhatsApp que vende',S,B)
+build('Anatomía de un agente de WhatsApp que vende',S,B,motion='float')

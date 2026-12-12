@@ -18,4 +18,4 @@ S=[
  dict(t='cta',theme='dark',top=210,hs=130,w=640,lines=[('¿TIENES UNA',W),('AGENCIA?',A)],sub='Escríbeme **AGENCIA** y te cuento cómo funciona.',btn='Escríbeme AGENCIA',
       img=P('ajedrez',pos=dict(right='0px',bottom='0px',height='1000px',width='473px'))),
 ]
-build('Agencias: el servicio recurrente que les falta a tus clientes',S,B)
+build('Agencias: el servicio recurrente que les falta a tus clientes',S,B,motion='push')

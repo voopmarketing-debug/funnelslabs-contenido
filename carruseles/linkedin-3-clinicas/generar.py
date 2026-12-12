@@ -15,4 +15,4 @@ S=[
       img=P('busto-lima',pos=dict(right='0px',bottom='0px',height='960px',width='432px'),feather='l',matchbg=False)),
  dict(t='cta',theme='dark',top=210,hs=116,w=640,lines=[('¿Y SI TU CLÍNICA',W),('RESPONDIERA',A),('ASÍ?',W)],sub='Comenta **AGENTE** y te muestro cómo quedaría en tu clínica.',btn='Comenta AGENTE',img=ARCO),
 ]
-build('Clínicas: del hola, ¿precio? a la cita en 5 mensajes',S,B)
+build('Clínicas: del hola, ¿precio? a la cita en 5 mensajes',S,B,motion='chat')

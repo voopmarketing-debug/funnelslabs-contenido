@@ -54,12 +54,14 @@ def slide(s,i,n):
         w=nwords(*[l[0] for l in s['lines']],s['sub'])
     elif t=='chat':
         msgs=s.get('msgs') or [dict(who=s['who'],msg=s['msg'],chip=s.get('chip'),it=s.get('it'))]
-        bub=''
+        bub=''; dl=.9
         for x in msgs:
             who='PACIENTE' if x['who']=='p' else 'AGENTE DE IA'
             chip=f'<span class="chip">{html.escape(x["chip"])}</span>' if x.get('chip') else ''
             cls=f'bub {x["who"]}'+(' it' if x.get('it') else '')
-            bub+=f'<div class="wh {x["who"]}">{who}</div><div class="{cls}">{chip}{md(x["msg"])}</div>'
+            ty=('<div class="ty" style="--d:%.2fs"><div class="dots"><span></span><span></span><span></span></div></div>'%dl) if x['who']=='a' else ''
+            bub+=f'<div class="wh {x["who"]}" style="--d:{dl:.2f}s">{who}</div>{ty}<div class="{cls}" style="--d:{dl:.2f}s">{chip}{md(x["msg"])}</div>'
+            dl+=1.8
         body=(f'<div class="blk" style="top:{top}px;width:900px"><div class="tag">{html.escape(s["label"])}</div></div>'
               f'<div class="chat"><div class="hd"><div class="av">{LOGO}</div><div><b>{html.escape(s["clinic"])}</b><span>en línea</span></div></div>'
               f'<div class="bd">{bub}</div></div>')
@@ -68,11 +70,57 @@ def slide(s,i,n):
         body=(f'<div class="blk" style="top:{top}px;width:{s.get("w",640)}px">{head(s["lines"],s.get("hs",120))}<p class="sb" style="font-size:{s.get("ss",34)}px">{md(s.get("sub",""))}</p>'
               f'<div class="btn">{html.escape(s["btn"])}<i>{ARROW}</i></div></div>')
         w=nwords(*[l[0] for l in s['lines']],s.get('sub',''),s['btn'])
+    dur=(dl+2.4) if t=='chat' else (4.2 if t=='cta' else 3.6)
     arrow='' if t=='cta' else f'<div class="go">{ARROW}</div>'
     micro='Sistema de ventas<br>llave en mano.'
-    return (f'<section class="slide th-{th}" style="background:{bg};--bg:{bg};--fg:{T["fg"]};--mut:{T["mut"]};--ac:{T["ac"]};--line:{T["line"]}">'
+    return (f'<section class="slide th-{th}" data-dur="{dur:.1f}" style="background:{bg};--bg:{bg};--fg:{T["fg"]};--mut:{T["mut"]};--ac:{T["ac"]};--line:{T["line"]}">'
             f'{image(s)}<div class="lg"><i>{LOGO}</i>FUNNELS LABS</div><div class="mi">{micro}</div>{body}'
             f'<div class="pg">{i:02d} / {n:02d}</div>{arrow}</section>'), w
+ANIM='''
+.ty{display:none}
+@keyframes rise{from{opacity:0;transform:translateY(70px)}to{opacity:1;transform:none}}
+@keyframes fadeup{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes imin{from{opacity:0;transform:translateY(90px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes flo{from{transform:translateY(0) rotate(0)}to{transform:translateY(-26px) rotate(1.8deg)}}
+@keyframes clipin{from{clip-path:inset(100% 0 0 0);transform:scale(1.18)}to{clip-path:inset(0 0 0 0);transform:none}}
+@keyframes slidel{from{opacity:0;transform:translateX(-140px)}to{opacity:1;transform:none}}
+@keyframes wipe{from{transform:translateX(0)}to{transform:translateX(101%)}}
+@keyframes pop{from{opacity:0;transform:scale(.55) translateY(30px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes tyk{0%{opacity:0}12%{opacity:1}88%{opacity:1}100%{opacity:0}}
+@keyframes dot{from{transform:translateY(0);opacity:.45}to{transform:translateY(-10px);opacity:1}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(10px)}}
+.anim .sb,.anim .tag,.anim .card,.anim .idx{animation:fadeup .7s ease 1s both}
+.anim .btn{animation:fadeup .7s ease 1.1s both,pulse 1.6s ease-in-out 2s infinite}
+.anim .go{animation:nudge 1.2s ease-in-out infinite}
+.anim .lg,.anim .mi,.anim .pg{animation:fade .6s ease both}
+.ty{height:0;position:relative;align-self:flex-end}.anim .ty{display:block;animation:tyk 1s linear calc(var(--d) - 1s) both}
+.ty .dots{position:absolute;right:30px;bottom:-62px;display:flex;gap:10px;z-index:2}
+.ty .dots span{width:18px;height:18px;border-radius:50%;background:#B5FF2B;animation:dot .5s ease-in-out infinite alternate}
+.ty .dots span:nth-child(2){animation-delay:.15s}.ty .dots span:nth-child(3){animation-delay:.3s}
+.anim.mo-float .im{animation:imin 1s cubic-bezier(.2,.8,.2,1) both,flo 4.2s ease-in-out 1s infinite alternate}
+.anim.mo-float h1 span{animation:rise .8s cubic-bezier(.2,.8,.2,1) calc(.2s + .14s*var(--i,1)) both}
+.anim.mo-chat .im{animation:imin 1s cubic-bezier(.2,.8,.2,1) both}
+.anim.mo-chat h1 span{animation:rise .7s cubic-bezier(.2,.8,.2,1) calc(.15s + .12s*var(--i,1)) both}
+.anim.mo-chat .bub{animation:pop .5s cubic-bezier(.2,1.3,.4,1) var(--d) both}
+.anim.mo-chat .bub.p{transform-origin:left bottom}.anim.mo-chat .bub.a{transform-origin:right bottom}
+.anim.mo-chat .wh{animation:fade .4s ease var(--d) both}
+.anim.mo-chat .chat{animation:fadeup .6s ease .1s both}
+.anim.mo-push .slide::after{content:"";position:absolute;inset:0;background:#B5FF2B;z-index:20;animation:wipe .75s cubic-bezier(.7,0,.2,1) both}
+.anim.mo-push .th-lime::after{background:#0b0d0c}
+.anim.mo-push .im{animation:clipin 1.2s cubic-bezier(.7,0,.2,1) .35s both}
+.anim.mo-push h1 span{animation:slidel .7s cubic-bezier(.2,.8,.2,1) calc(.5s + .13s*var(--i,1)) both}
+h1 span:nth-of-type(1){--i:1}
+h1 span:nth-of-type(2){--i:2}
+h1 span:nth-of-type(3){--i:3}
+h1 span:nth-of-type(4){--i:4}
+h1 span:nth-of-type(5){--i:5}
+h1 span:nth-of-type(6){--i:6}
+h1 span:nth-of-type(7){--i:7}
+h1 span:nth-of-type(8){--i:8}
+h1 span:nth-of-type(9){--i:9}
+'''
 CSS='''*{box-sizing:border-box;margin:0;padding:0}
 @page{size:1080px 1350px;margin:0}
 body{background:#222;display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0;font-family:"Inter",Arial,sans-serif;-webkit-font-smoothing:antialiased}
@@ -113,11 +161,11 @@ h1 span{display:inline-block}
 .wh{font-size:21px;font-weight:700;letter-spacing:.18em;color:#8b908a;margin:30px 0 12px}.wh.a{text-align:right}.wh:first-child{margin-top:0}
 @media print{body{background:none;padding:0;gap:0;display:block}.slide{margin:0}}
 '''
-def build(name, slides, base, limit=25):
+def build(name, slides, base, limit=25, motion=None):
     os.chdir(base); n=len(slides); out=[]; rep=[]
     for i,s in enumerate(slides,1):
         h,w=slide(s,i,n); out.append(h); rep.append(w)
     fonts='<link rel="stylesheet" href="../_fonts/inter.css"><link rel="stylesheet" href="../_fonts/barlow-condensed.css">'
-    open('carrusel.html','w').write(f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>{html.escape(name)}</title>{fonts}<style>{CSS}</style></head><body>{"".join(out)}</body></html>')
+    open('carrusel.html','w').write(f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>{html.escape(name)}</title>{fonts}<style>{CSS}{ANIM}</style></head><body class="{('mo-'+motion) if motion else ''}">{"".join(out)}</body></html>')
     over=[(i,w) for i,w in enumerate(rep,1) if w>limit]
     print(name,'palabras:',rep,'| >',limit,':',over or 'ninguna')

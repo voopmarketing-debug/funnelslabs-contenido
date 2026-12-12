@@ -15,3 +15,10 @@ Las imágenes 3D recortadas de esas referencias (sin el texto de la marca origin
 1. Carpeta `carruseles/<slug>/` con `generar.py` (copiar uno de `linkedin-1…4`) y definir la lista de slides con `_motor_linkedin_3d.py` (tipos: hero, text, step, piece, chat, cta).
 2. `python3 generar.py` → `carrusel.html`; `node ../../.claude/skills/carruseles-funnels-labs/scripts/render.cjs carrusel.html` → PNG; `node ../_pdf.cjs carrusel.html <slug>.pdf` → PDF.
 3. Si se necesitan más imágenes 3D, agregar el recorte en `extraer.py`.
+
+## Animación (video)
+`build(..., motion='float'|'chat'|'push')` añade la clase `mo-<motion>` al `<body>`; el PNG/PDF no cambia. `node carruseles/_video.cjs carrusel.html salida.mp4 25` exporta un MP4 1080x1350.
+- **float:** la imagen entra desde abajo y flota; el titular sube línea por línea.
+- **chat:** burbujas que aparecen con «escribiendo…» (para carruseles con conversación).
+- **push:** cortina de color, imagen que se revela y titular que entra por la izquierda.
+Cada carrusel usa un movimiento distinto. Cada slide dura su `data-dur` (3,6 s; 4,2 s la de CTA; los chats, según sus burbujas).
