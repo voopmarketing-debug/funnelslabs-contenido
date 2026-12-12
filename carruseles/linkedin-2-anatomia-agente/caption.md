@@ -12,7 +12,7 @@ Uno que vende tiene siete piezas:
 → Traspaso: sabe cuándo pasar la conversación a una persona.
 → Seguimiento: vuelve a escribir a quien no agendó.
 
-La mayoría de los negocios tiene una o dos. Las que faltan son las que convierten un chat en una venta.
+Cuando falta alguna, ahí es donde un chat se queda en conversación y no llega a venta.
 
 ¿Cuántas de estas 7 tiene tu WhatsApp hoy? Comenta AGENTE.
 
