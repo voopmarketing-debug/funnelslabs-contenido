@@ -39,3 +39,10 @@ Style: premium 3D render, black matte plastic and brushed metal with neon lime g
 ---
 
 Nota: en `IMAGENES-USADAS.md` ya está retirado el puzzle y el ajedrez; si Gemini repite un objeto parecido (puzzle, megáfono, ajedrez), lo descarto para no repetir.
+
+---
+
+## Corrección tras la primera prueba (Hoja A)
+Gemini devolvió un estilo caricatura a todo color, con degradado azul y un título. No sirve: recolorearlo queda manchado. Para la próxima:
+1. Adjunta como referencia de estilo 2 o 3 de nuestras imágenes (`img/altavoz.png`, `img/puzzle.png`, `img/ajedrez.png`) y escribe: "Match the exact style, materials and colors of the attached reference images."
+2. Añade al final de cada prompt: `Use ONLY black, charcoal gray, white highlights and neon lime #B5FF2B. No orange, red, blue, gold or any other color. Realistic matte 3D render, NOT cartoon, NOT clip-art, NOT glossy toy. No title, no caption, no text of any kind. Plain flat light gray background #EDEDE8, no gradient, no grid, no sparkles, no confetti, no arrows or trend lines, no people icons, no decorative elements around the objects.`
