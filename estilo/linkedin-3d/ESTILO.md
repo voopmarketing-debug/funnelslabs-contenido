@@ -22,3 +22,6 @@ Las imágenes 3D recortadas de esas referencias (sin el texto de la marca origin
 - **chat:** burbujas que aparecen con «escribiendo…» (para carruseles con conversación).
 - **push:** cortina de color, imagen que se revela y titular que entra por la izquierda.
 Cada carrusel usa un movimiento distinto. Cada slide dura su `data-dur` (3,6 s; 4,2 s la de CTA; los chats, según sus burbujas).
+
+## Imágenes: no repetir
+Nunca repetir imágenes 3D entre posts. Revisa y actualiza `IMAGENES-USADAS.md` en cada carrusel. Si no hay imágenes libres, pide nuevas; no reutilices.
