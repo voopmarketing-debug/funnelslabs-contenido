@@ -25,3 +25,12 @@ Cada carrusel usa un movimiento distinto. Cada slide dura su `data-dur` (3,6 s; 
 
 ## Imágenes: no repetir
 Nunca repetir imágenes 3D entre posts. Revisa y actualiza `IMAGENES-USADAS.md` en cada carrusel. Si no hay imágenes libres, pide nuevas; no reutilices.
+
+## Fórmula viral de storytelling (6 cards)
+1. **Gancho (HISTORIA):** un personaje y una tensión concreta («Ana pagó 5 herramientas. Vendió cero.»).
+2. **EL PROBLEMA:** lo que pasaba, en una escena clara.
+3. **EL ERROR:** el giro (fondo lima): lo que de verdad estaba mal.
+4. **LA SOLUCIÓN:** qué se hizo distinto (sistema llave en mano, sin vender «solo un agente»).
+5. **EL CAMBIO:** cómo queda el negocio después, sin cifras inventadas.
+6. **CTA:** una pregunta que duela + «Comenta PALABRA y …».
+Cada card lleva su etiqueta (`tag=`) para que la estructura se vea: HISTORIA, EL PROBLEMA, EL ERROR, LA SOLUCIÓN, EL CAMBIO. Máximo 25 palabras por card y 2 iconos nuevos de la biblioteca por carrusel.

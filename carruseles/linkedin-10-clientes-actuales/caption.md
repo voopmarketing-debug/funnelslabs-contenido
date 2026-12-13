@@ -1,6 +1,6 @@
 # Post LinkedIn — linkedin-10-clientes-actuales
 
-Elena solo pensaba en clientes nuevos. Los que ya compraron, se olvidaron de ella.
+Elena buscaba clientes nuevos. Los mejores ya estaban en su lista.
 
 Tenía sus datos, sus compras y sus fechas. No los usaba.
 

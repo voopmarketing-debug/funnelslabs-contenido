@@ -1,6 +1,6 @@
 # Post LinkedIn — linkedin-5-llave-en-mano
 
-Ana compró 5 herramientas y seguía sin vender.
+Ana pagó 5 herramientas. Vendió cero.
 
 Una para anuncios. Otra para el chat. Otra para agendar. Ninguna hablaba con la otra.
 

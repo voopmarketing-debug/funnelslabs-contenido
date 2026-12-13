@@ -1,6 +1,6 @@
 # Post LinkedIn — linkedin-9-carrito-abandonado
 
-Lucía veía carritos llenos y compras que nunca llegaban.
+Lucía perdía ventas cada día y ni lo sabía: carritos llenos, compras que nunca llegaban.
 
 El cliente elegía, se distraía y se iba.
 

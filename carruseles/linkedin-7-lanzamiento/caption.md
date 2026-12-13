@@ -1,6 +1,6 @@
 # Post LinkedIn — linkedin-7-lanzamiento
 
-Marta lanzó su oferta. El primer día vendió. El segundo, nada.
+El lanzamiento de Marta salió bien. El día 2 fue un desierto.
 
 Todo el presupuesto fue al lanzamiento y nada al seguimiento.
 

@@ -1,6 +1,6 @@
 # Post LinkedIn — linkedin-8-confianza
 
-Nadie le compraba a Juan. No era el precio: era la confianza.
+Juan tenía el mejor servicio. Nadie le compraba. No era el precio: era la confianza.
 
 Su página no mostraba su proceso ni cómo trabaja.
 

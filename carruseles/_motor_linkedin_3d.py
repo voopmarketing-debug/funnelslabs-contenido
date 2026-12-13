@@ -44,8 +44,9 @@ def slide(s,i,n):
         body=f'<div class="blk" style="top:{top}px;width:{s.get("w",600)}px">{tag}{head(s["lines"],s.get("hs",118))}<p class="sb" style="font-size:{s.get("ss",30)}px">{md(s.get("sub",""))}</p></div>'
         w=nwords(s.get('tag',''),*[l[0] for l in s['lines']],s.get('sub',''))
     elif t=='text':
-        body=f'<div class="blk" style="top:{top}px;width:{s.get("w",900)}px">{head(s["lines"],s.get("hs",118))}<p class="sb" style="font-size:{s.get("ss",34)}px">{md(s.get("sub",""))}</p></div>'
-        w=nwords(*[l[0] for l in s['lines']],s.get('sub',''))
+        tg=f'<div class="tag">{html.escape(s["tag"])}</div>' if s.get('tag') else ''
+        body=f'<div class="blk" style="top:{top}px;width:{s.get("w",900)}px">{tg}{head(s["lines"],s.get("hs",118))}<p class="sb" style="font-size:{s.get("ss",34)}px">{md(s.get("sub",""))}</p></div>'
+        w=nwords(s.get('tag',''),*[l[0] for l in s['lines']],s.get('sub',''))
     elif t=='step':
         body=(f'<div class="blk" style="top:{top}px;width:900px"><div class="tag">{html.escape(s["step"])}</div>{head(s["lines"],s.get("hs",120))}'
               f'<div class="card"><small>{html.escape(s["exlabel"])}</small><span>{md(s["ex"])}</span></div></div>')

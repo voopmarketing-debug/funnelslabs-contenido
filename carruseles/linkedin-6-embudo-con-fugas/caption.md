@@ -1,6 +1,6 @@
 # Post LinkedIn — linkedin-6-embudo-con-fugas
 
-Carlos tenía muchas visitas y casi ninguna venta.
+Carlos tenía miles de visitas. Casi cero ventas.
 
 La gente entraba, miraba y se iba. Nadie les preguntaba nada.
 
