@@ -21,13 +21,13 @@ Cada imagen se usa en un solo carrusel. Los repetidos se cambiaron por iconos de
 ## Disponibles (hojas A, B y C de Gemini, PNG con transparencia; usar con tema oscuro/claro, el motor toma el fondo del tema)
 | Imagen | Usada en |
 |---|---|
-| embudo | — |
-| cohete | — |
-| trofeo | — |
+| embudo | C6 |
+| cohete | C7 |
+| trofeo | C8 |
 | diana | C4 |
 | monedas | C4 |
-| carrito | — |
-| regalo | — |
+| carrito | C9 |
+| regalo | C10 |
 | apreton | C4 |
 | burbuja | C2 |
 | celular | C2 |
@@ -35,15 +35,15 @@ Cada imagen se usa en un solo carrusel. Los repetidos se cambiaron por iconos de
 | reloj | C4 |
 | robot | C2 |
 | audifonos | C4 |
-| campana | — |
-| avion | — |
+| campana | C7 |
+| avion | C9 |
 | grafico | C4 |
-| engranajes | — |
-| llave | — |
-| escudo | — |
-| lupa | — |
+| engranajes | C5 |
+| llave | C5 |
+| escudo | C8 |
+| lupa | C6 |
 | capas | C2 |
 | bombilla | — |
-| base-datos | — |
+| base-datos | C10 |
 
 Las 8 imágenes de las referencias originales ya están gastadas. Para más, pedir hojas nuevas (ver PROMPTS-GEMINI.md).
