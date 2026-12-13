@@ -16,7 +16,9 @@ def md(t): return re.sub(r'\*\*(.+?)\*\*',r'<b class="a">\1</b>',html.escape(t).
 def nwords(*p):
     t=re.sub(r'\*\*','',' '.join(x for x in p if x)); return len(re.findall(r"[\wÁÉÍÓÚÜÑáéíóúüñ$%€.,:;¿?¡!«»“”/×=→+-]+",t))
 def img_bg(name):
-    im=Image.open(os.path.join(ROOT,name+'.png')).convert('RGB'); a=np.array(im)[:14].reshape(-1,3); return '#%02x%02x%02x'%tuple(np.median(a,0).astype(int))
+    im0=Image.open(os.path.join(ROOT,name+'.png'))
+    if im0.mode=='RGBA' and im0.getchannel('A').getextrema()[0]<250: return None   # PNG con transparencia: usa el fondo del tema
+    im=im0.convert('RGB'); a=np.array(im)[:14].reshape(-1,3); return '#%02x%02x%02x'%tuple(np.median(a,0).astype(int))
 def image(s):
     i=s.get('img')
     if not i: return ''
@@ -34,7 +36,7 @@ def head(lines,size,color_a=True):
     return f'<h1 style="font-size:{size}px">{out}</h1>'
 def slide(s,i,n):
     th=s.get('theme','dark'); T=THEME[th]
-    bg=img_bg(s['img']['n']) if (s.get('img') and s.get('matchbg',True) and th!='lime') else T['bg']
+    bg=(img_bg(s['img']['n']) if (s.get('img') and s.get('matchbg',True) and th!='lime') else None) or T['bg']
     t=s['t']; body=''; w=0
     top=s.get('top',150)
     if t=='hero':

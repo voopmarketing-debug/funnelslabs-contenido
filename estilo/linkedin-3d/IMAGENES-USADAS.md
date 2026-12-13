@@ -16,4 +16,16 @@ Si no quedan imágenes libres, NO reutilizar: pedir imágenes nuevas (referencia
 | laptop | retirada (la reemplazó dashboard en C3) |
 | dashboard | C3 |
 
-Estado: las 8 imágenes extraídas de las referencias ya están gastadas. Los próximos carruseles necesitan imágenes nuevas.
+## Disponibles (hoja A de Gemini, PNG con transparencia; usar con tema oscuro/claro, el motor toma el fondo del tema)
+| Imagen | Usada en |
+|---|---|
+| embudo | — |
+| cohete | — |
+| trofeo | — |
+| diana | — |
+| monedas | — |
+| carrito | — |
+| regalo | — |
+| apreton | — |
+
+Las 8 imágenes de las referencias originales ya están gastadas. Para más, pedir las hojas B y C (ver PROMPTS-GEMINI.md).
