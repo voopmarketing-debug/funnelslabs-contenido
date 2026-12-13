@@ -16,7 +16,7 @@ Si no quedan imágenes libres, NO reutilizar: pedir imágenes nuevas (referencia
 | laptop | retirada (la reemplazó dashboard en C3) |
 | dashboard | C3 |
 
-## Disponibles (hojas A y B de Gemini, PNG con transparencia; usar con tema oscuro/claro, el motor toma el fondo del tema)
+## Disponibles (hojas A, B y C de Gemini, PNG con transparencia; usar con tema oscuro/claro, el motor toma el fondo del tema)
 | Imagen | Usada en |
 |---|---|
 | embudo | — |
@@ -35,5 +35,13 @@ Si no quedan imágenes libres, NO reutilizar: pedir imágenes nuevas (referencia
 | audifonos | — |
 | campana | — |
 | avion | — |
+| grafico | — |
+| engranajes | — |
+| llave | — |
+| escudo | — |
+| lupa | — |
+| capas | — |
+| bombilla | — |
+| base-datos | — |
 
-Las 8 imágenes de las referencias originales ya están gastadas. Para más, pedir la hoja C (ver PROMPTS-GEMINI.md).
+Las 8 imágenes de las referencias originales ya están gastadas. Para más, pedir hojas nuevas (ver PROMPTS-GEMINI.md).

@@ -25,7 +25,15 @@ Fuente de verdad de las imágenes 3D para contenido (carruseles, banners, posts)
 | `audifonos` | Audífonos con micrófono | atención al cliente, soporte |
 | `campana` | Campana | notificaciones, recordatorios |
 | `avion` | Avión de papel | envío, seguimiento, mensaje enviado |
+| `grafico` | Gráfico de barras | métricas, KPIs, crecimiento medible |
+| `engranajes` | Engranajes | automatización, procesos, sistema |
+| `llave` | Llave | llave en mano, acceso, solución lista |
+| `escudo` | Escudo con check | confianza, seguridad, garantía |
+| `lupa` | Lupa | análisis, diagnóstico, espiar competencia |
+| `capas` | Capas de plataforma | sistema por capas, stack, plataforma |
+| `bombilla` | Bombilla | ideas, soluciones, aprendizaje |
+| `base-datos` | Base de datos | datos, CRM, información de clientes |
 
 **Otras imágenes ya gastadas** (no usar más): ajedrez, altavoz, arco, astronauta, laptop-movil, puzzle, busto-lima. Panel de métricas: `dashboard` (maqueta con cifras de muestra; ver ESTILO.md).
 
-**Hojas de origen:** `gemini/hoja-A-v2.jpg`, `gemini/hoja-B.jpg`.
+**Hojas de origen:** `gemini/hoja-A-v2.jpg`, `gemini/hoja-B.jpg`, `gemini/hoja-C.jpg`.
