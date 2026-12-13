@@ -6,15 +6,17 @@ Si no quedan imágenes libres, NO reutilizar: pedir imágenes nuevas (referencia
 
 | Imagen | Usada en |
 |---|---|
-| ajedrez | C1, C2, C4 (ya repetida; no usar más) |
-| altavoz | C1, C2, C4 (ya repetida; no usar más) |
-| arco | C1, C2, C3, C4 (cierre; no usar más) |
-| astronauta | C1, C4 (no usar más) |
-| laptop-movil | C1, C2, C4 (no usar más) |
-| puzzle | C2, C4 (no usar más) |
-| busto-lima | C3, C4 (no usar más) |
-| laptop | retirada (la reemplazó dashboard en C3) |
+| ajedrez | C1 |
+| altavoz | C1 |
+| arco | C1 (cierre) |
+| astronauta | C1 |
+| laptop-movil | C1 |
+| puzzle | C2 |
+| busto-lima | C3 |
 | dashboard | C3 |
+| laptop | retirada |
+
+Cada imagen se usa en un solo carrusel. Los repetidos se cambiaron por iconos de la biblioteca (C2, C3 y C4).
 
 ## Disponibles (hojas A, B y C de Gemini, PNG con transparencia; usar con tema oscuro/claro, el motor toma el fondo del tema)
 | Imagen | Usada en |
@@ -22,25 +24,25 @@ Si no quedan imágenes libres, NO reutilizar: pedir imágenes nuevas (referencia
 | embudo | — |
 | cohete | — |
 | trofeo | — |
-| diana | — |
-| monedas | — |
+| diana | C4 |
+| monedas | C4 |
 | carrito | — |
 | regalo | — |
-| apreton | — |
-| burbuja | — |
-| celular | — |
-| calendario | — |
-| reloj | — |
-| robot | — |
-| audifonos | — |
+| apreton | C4 |
+| burbuja | C2 |
+| celular | C2 |
+| calendario | C3 |
+| reloj | C4 |
+| robot | C2 |
+| audifonos | C4 |
 | campana | — |
 | avion | — |
-| grafico | — |
+| grafico | C4 |
 | engranajes | — |
 | llave | — |
 | escudo | — |
 | lupa | — |
-| capas | — |
+| capas | C2 |
 | bombilla | — |
 | base-datos | — |
 

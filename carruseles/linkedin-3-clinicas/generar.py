@@ -13,6 +13,6 @@ S=[
  dict(t='chat',theme='dark',top=170,clinic=C,label='Y queda la cita',msgs=[dict(who='a',msg='Confirmación + dirección + recordatorio el día anterior.',it=True)]),
  dict(t='hero',theme='lime',top=210,w=600,hs=112,lines=[('LO CLAVE:',W),('RESPONDER',W),('LA PREGUNTA',W),('Y HACER',W),('UNA PREGUNTA.',A)],sub='Nunca dejar el chat en un callejón sin salida.',ss=31,
       img=P('busto-lima',pos=dict(right='0px',bottom='0px',height='960px',width='432px'),feather='l',matchbg=False)),
- dict(t='cta',theme='dark',top=210,hs=116,w=640,lines=[('¿Y SI TU CLÍNICA',W),('RESPONDIERA',A),('ASÍ?',W)],sub='Comenta **AGENTE** y te muestro cómo quedaría en tu clínica.',btn='Comenta AGENTE',img=ARCO),
+ dict(t='cta',theme='dark',top=210,hs=116,w=640,lines=[('¿Y SI TU CLÍNICA',W),('RESPONDIERA',A),('ASÍ?',W)],sub='Comenta **AGENTE** y te muestro cómo quedaría en tu clínica.',btn='Comenta AGENTE',img=P('calendario',pos=dict(right='-20px',bottom='60px',width='470px',height='484px'),feather='')),
 ]
 build('Clínicas: del hola, ¿precio? a la cita en 5 mensajes',S,B,motion='chat')
