@@ -5,3 +5,5 @@ Antes de crear contenido, lee `POSICIONAMIENTO.md` (Funnels Labs = sistema de ve
 Para carruseles de LinkedIn usa el estilo guardado en `estilo/linkedin-3d/ESTILO.md` (motor: `carruseles/_motor_linkedin_3d.py`).
 
 Carruseles LinkedIn 3D: nunca repetir imágenes entre posts; mira y actualiza `estilo/linkedin-3d/IMAGENES-USADAS.md`.
+
+Biblioteca interna de iconos 3D: `estilo/linkedin-3d/BIBLIOTECA.md` (vista previa `biblioteca.png`). Úsala siempre que crees contenido nuevo y respeta `IMAGENES-USADAS.md`.

@@ -29,11 +29,15 @@ Style: premium 3D render, black matte plastic and brushed metal with neon lime g
 ## Hoja C — Datos, sistema y confianza
 
 ```
-Create one single image: a clean product-sheet of 8 separate 3D objects arranged in a 4x2 grid on a plain light gray background (#EDEDE8), each object fully visible and centered in its own cell, with generous empty space between objects, no overlap, no text, no letters, no logos, no numbers on any object.
+Match the exact style, materials and colors of the 3 attached reference images (matte black 3D objects with neon lime green accents, soft studio lighting).
 
-Objects: 1) a 3D bar chart with rising bars, black with the tallest bar in lime; 2) a gear cog with a smaller lime cog meshed to it; 3) a key (turnkey), black with a lime head; 4) a shield with a check mark, black and lime; 5) a magnifying glass, black frame with lime lens glow; 6) a stack of three rounded layers (platform layers), black with a lime middle layer; 7) a lightbulb, glass with a lime filament; 8) a puzzle of three connected pieces forming a ring, black and lime.
+Create ONE single image: a clean product-sheet of 8 separate 3D objects arranged in a 4x2 grid on a plain flat light gray background (#EDEDE8). Each object is fully visible, centered in its own cell, with generous empty space between objects, no overlap. Aspect ratio 16:9, as large and sharp as possible.
 
-Style: premium 3D render, black matte plastic and brushed metal with neon lime green (#B5FF2B) accents, soft studio lighting from the upper left, short soft shadow under each object, high detail, sharp edges, consistent style and scale across all eight objects, modern tech-brand look.
+The 8 objects: 1) a 3D bar chart with rising bars, black with the tallest bar in lime and no numbers or labels; 2) a gear cog with a smaller lime cog meshed to it; 3) a key (turnkey), black with a lime head; 4) a shield with a check mark, black and lime; 5) a magnifying glass, black frame with a lime glow in the lens; 6) a stack of three rounded layers (platform layers), black with the middle layer in lime; 7) a lightbulb, dark glass with a lime filament; 8) a database cylinder (server stack), black with lime rings.
+
+Style: premium realistic 3D render, black matte plastic and brushed metal with neon lime green (#B5FF2B) accents, soft studio lighting from the upper left, short soft shadow under each object, high detail, sharp edges, same style and scale across all eight objects.
+
+Use ONLY black, charcoal gray, white highlights and neon lime #B5FF2B. No orange, red, blue, gold or any other color. Realistic matte 3D render, NOT cartoon, NOT clip-art, NOT glossy toy. No title, no caption, no text, no letters, no numbers, no logos of any kind. No gradient, no grid, no sparkles, no confetti, no arrows or trend lines, no people icons, no decorative elements around the objects.
 ```
 
 ---
