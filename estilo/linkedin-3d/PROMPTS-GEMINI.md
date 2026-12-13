@@ -1,0 +1,41 @@
+# Prompts para Gemini — hojas de objetos 3D (varios por imagen)
+
+Cómo usarlos: pega UN prompt por conversación, pide la imagen en 4:5 o la más grande posible, y descarga el original sin recortar ni capturar pantalla. Pídele a Gemini "regenera" si salen letras, logos o objetos pegados. Pásame el archivo y yo recorto cada objeto y lo registro en `IMAGENES-USADAS.md`.
+
+Bloque de estilo (ya incluido en cada prompt): render 3D premium, plástico y metal negro mate, acentos en verde lima neón #B5FF2B, luz de estudio suave, sombra corta, fondo gris claro liso #EDEDE8.
+
+---
+
+## Hoja A — Ventas y conversión
+
+```
+Create one single image: a clean product-sheet of 8 separate 3D objects arranged in a 4x2 grid on a plain light gray background (#EDEDE8), each object fully visible, centered in its own cell, with generous empty space between objects, no overlap, no text, no letters, no logos, no numbers on any object.
+
+Objects: 1) a funnel (sales funnel) in glossy black with neon lime glow inside; 2) a rocket launching, matte black body with lime flame; 3) a trophy cup, black with lime base; 4) a bullseye target with an arrow in the center, black and lime; 5) a stack of coins with an upward arrow, black and lime; 6) a shopping cart, matte black with lime handle; 7) a gift box with a lime ribbon; 8) a handshake of two abstract 3D hands, black and lime.
+
+Style: premium 3D render, black matte plastic and brushed metal with neon lime green (#B5FF2B) accents, soft studio lighting from the upper left, short soft shadow under each object, high detail, sharp edges, consistent style and scale across all eight objects, modern tech-brand look.
+```
+
+## Hoja B — Chat, agenda y atención
+
+```
+Create one single image: a clean product-sheet of 8 separate 3D objects arranged in a 4x2 grid on a plain light gray background (#EDEDE8), each object fully visible and centered in its own cell, with generous empty space between objects, no overlap, no text, no letters, no logos, no numbers on any object.
+
+Objects: 1) a chat bubble with three typing dots, glossy black with lime dots; 2) a smartphone showing an abstract lime chat interface with no readable text; 3) a calendar page with a lime check mark (no numbers); 4) a clock, black with lime hands; 5) a robot assistant head, friendly, matte black with lime eyes; 6) a headset with microphone, black and lime; 7) a bell notification icon, black with a lime dot; 8) a paper airplane (message sent), black and lime.
+
+Style: premium 3D render, black matte plastic and brushed metal with neon lime green (#B5FF2B) accents, soft studio lighting from the upper left, short soft shadow under each object, high detail, sharp edges, consistent style and scale across all eight objects, modern tech-brand look.
+```
+
+## Hoja C — Datos, sistema y confianza
+
+```
+Create one single image: a clean product-sheet of 8 separate 3D objects arranged in a 4x2 grid on a plain light gray background (#EDEDE8), each object fully visible and centered in its own cell, with generous empty space between objects, no overlap, no text, no letters, no logos, no numbers on any object.
+
+Objects: 1) a 3D bar chart with rising bars, black with the tallest bar in lime; 2) a gear cog with a smaller lime cog meshed to it; 3) a key (turnkey), black with a lime head; 4) a shield with a check mark, black and lime; 5) a magnifying glass, black frame with lime lens glow; 6) a stack of three rounded layers (platform layers), black with a lime middle layer; 7) a lightbulb, glass with a lime filament; 8) a puzzle of three connected pieces forming a ring, black and lime.
+
+Style: premium 3D render, black matte plastic and brushed metal with neon lime green (#B5FF2B) accents, soft studio lighting from the upper left, short soft shadow under each object, high detail, sharp edges, consistent style and scale across all eight objects, modern tech-brand look.
+```
+
+---
+
+Nota: en `IMAGENES-USADAS.md` ya está retirado el puzzle y el ajedrez; si Gemini repite un objeto parecido (puzzle, megáfono, ajedrez), lo descarto para no repetir.
