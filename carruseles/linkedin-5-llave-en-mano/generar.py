@@ -4,7 +4,7 @@ from _motor_linkedin_3d import build
 W,A='w','a'
 def P(n,**k): return dict(n=n,pos=k.pop('pos'),feather='',**k)
 S=[
- dict(t='hero',theme='dark',top=190,w=620,hs=108,tag='HISTORIA',lines=[('ANA PAGÓ',W),('5 HERRAMIENTAS.',A),('VENDIÓ',W),('CERO.',A)],sub='',img=P('llave',pos=dict(right='0px',bottom='0px',width='560px',height='587px'))),
+ dict(t='hero',theme='dark',top=190,w=860,hs=108,tag='HISTORIA',lines=[('ANA PAGÓ',W),('5 HERRAMIENTAS.',A),('VENDIÓ',W),('CERO.',A)],sub='',img=P('llave',pos=dict(right='0px',bottom='0px',width='560px',height='587px'))),
  dict(t='text',tag='EL PROBLEMA',theme='light',top=190,hs=112,lines=[('UNA PARA ANUNCIOS.',W),('OTRA PARA EL CHAT.',W),('OTRA PARA AGENDAR.',W),('NINGUNA HABLABA',A),('CON LA OTRA.',A)]),
  dict(t='text',tag='EL ERROR',theme='lime',top=210,hs=130,lines=[('COMPRÓ PIEZAS.',W),('NADIE LE',W),('ARMÓ EL',W),('SISTEMA.',A)]),
  dict(t='text',tag='LA SOLUCIÓN',theme='dark',top=180,hs=104,lines=[('LLAVE EN MANO:',A),('TODO DISEÑADO,',W),('CONECTADO Y',W),('FUNCIONANDO.',W)],img=P('engranajes',pos=dict(right='20px',bottom='30px',width='600px',height='568px'))),
