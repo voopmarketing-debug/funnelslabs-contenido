@@ -5,7 +5,7 @@ W,A='w','a'
 def P(n,**k): return dict(n=n,pos=k.pop('pos'),**k)
 ARCO=P('arco',pos=dict(right='0px',top='0px',width='318px',height='1350px'),feather='l')
 S=[
- dict(t='hero',theme='dark',top=190,w=610,hs=112,tag='HISTORIA',lines=[('ESTE MES,',W),('LAURA PERDIÓ',W),('US$1.350',A),('SIN SABERLO.',W)],sub='Ejemplo ilustrativo.',
+ dict(t='hero',theme='dark',top=190,w=610,hs=112,tag='HISTORIA',lines=[('ESTE MES,',W),('LAURA PERDIÓ',W),('US$1.350',A),('SIN SABERLO.',W)],sub='',
       img=P('ajedrez',pos=dict(right='0px',bottom='0px',height='1010px',width='478px'))),
  dict(t='text',theme='light',top=190,hs=108,lines=[('RECIBÍA 300',W),('MENSAJES AL MES.',W),('90 SE RESPONDÍAN',A),('TARDE O NUNCA.',A)],
       img=P('astronauta',pos=dict(right='0px',bottom='0px',height='640px',width='480px'))),

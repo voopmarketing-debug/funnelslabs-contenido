@@ -5,7 +5,7 @@ W,A='w','a'
 def P(n,**k): return dict(n=n,pos=k.pop('pos'),**k)
 ARCO=P('arco',pos=dict(right='0px',top='0px',width='318px',height='1350px'),feather='l')
 S=[
- dict(t='hero',theme='light',top=190,w=540,hs=112,tag='HISTORIA',lines=[('EL BOT DE',W),('DANIEL',A),('RESPONDÍA TODO.',W),('Y NO VENDÍA',W),('NADA.',A)],sub='Ejemplo ilustrativo.',
+ dict(t='hero',theme='light',top=190,w=540,hs=112,tag='HISTORIA',lines=[('EL BOT DE',W),('DANIEL',A),('RESPONDÍA TODO.',W),('Y NO VENDÍA',W),('NADA.',A)],sub='',
       img=P('puzzle',pos=dict(right='0px',bottom='0px',height='760px',width='556px'))),
  dict(t='text',theme='dark',top=190,hs=120,lines=[('CONTESTABA',W),('RÁPIDO,',W),('PERO SONABA',A),('A ROBOT',A),('Y NO PREGUNTABA',W),('NADA.',W)],
       img=P('altavoz',pos=dict(left='0px',bottom='0px',width='1080px',height='520px'),feather='t')),
