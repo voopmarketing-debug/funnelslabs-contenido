@@ -2,13 +2,13 @@
 
 Palabra clave: EMBUDO
 
-Carlos tenía miles de visitas y casi cero ventas.
+Miles de visitas y casi ninguna venta: el problema rara vez es el tráfico, sino las fugas del embudo.
 
-No era tráfico: eran fugas. Revisamos anuncio, página, mensaje y seguimiento, y donde había una fuga pusimos una respuesta.
+Revisamos cuatro puntos: anuncio, página, mensaje y seguimiento. Donde hay una fuga, se define una respuesta.
 
-¿Dónde se te va la gente a ti? Comenta EMBUDO y lo revisamos juntos.
+Si desea un diagnóstico de su embudo, comente EMBUDO.
 
 #Embudos #Ventas #FunnelsLabs
 
 ## Primer comentario
-¿En qué paso crees que pierdes más gente: anuncio, página, mensaje o seguimiento?
+¿En qué etapa de su embudo percibe la mayor pérdida: anuncio, página, mensaje o seguimiento?

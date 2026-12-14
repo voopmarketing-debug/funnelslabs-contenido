@@ -1,17 +1,16 @@
-# Post LinkedIn — C1 · Cuánto te cuesta no responder a tiempo
+# Post LinkedIn — C1 · Cuánto cuesta no responder a tiempo
 
 Palabra clave: AGENTE
 
-Laura perdió US$1.350 en un mes sin darse cuenta.
+Un caso que vemos con frecuencia: una empresa perdió US$1.350 en un mes por tiempos de respuesta.
 
-Le escribían 300 personas. 90 recibieron respuesta tarde o nunca. Si 9 de ellas habrían comprado un producto de US$150, son US$1.350 menos.
+Recibió 300 consultas por WhatsApp. 90 se atendieron tarde o nunca. Con una conversión del 10 %, son 9 ventas de US$150 que no se concretaron.
 
-No fue el precio ni los anuncios. Fue el tiempo de respuesta.
+El problema no estuvo en el precio ni en la publicidad, sino en la velocidad de atención.
 
-¿Te ha pasado algo parecido? Cuéntame en los comentarios.
-Y si quieres calcular cuánto te cuesta a ti, comenta AGENTE y te envío el kit.
+En Funnels Labs diseñamos sistemas de ventas llave en mano que responden a tiempo. Si desea estimar este costo en su negocio, comente AGENTE y le compartimos el kit de cálculo.
 
 #WhatsAppBusiness #SistemaDeVentas #FunnelsLabs
 
 ## Primer comentario
-Pregunta rápida: ¿en cuánto tiempo respondes hoy un mensaje nuevo? Cuéntame y lo vemos juntos.
+¿Cuál es hoy el tiempo promedio de respuesta a un mensaje nuevo en su empresa? Con gusto lo analizamos.

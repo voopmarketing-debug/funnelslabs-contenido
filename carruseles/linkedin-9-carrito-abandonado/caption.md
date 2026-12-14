@@ -2,13 +2,13 @@
 
 Palabra clave: CARRITO
 
-Lucía perdía ventas cada día y ni lo sabía: carritos llenos y compras que nunca llegaban.
+Carritos llenos y compras que no se completan: una pérdida diaria que muchas tiendas no miden.
 
-No lo perdió la tienda, lo perdió el silencio. Un mensaje a tiempo por WhatsApp, para recordar, resolver una duda y facilitar el pago, lo hace volver.
+Un mensaje oportuno por WhatsApp, que recuerde, resuelva una duda y facilite el pago, recupera ventas que se daban por perdidas.
 
-¿Cuántos carritos se te quedan? Comenta CARRITO y vemos cómo recuperarlos.
+Si desea analizar cómo recuperarlas, comente CARRITO.
 
 #Ecommerce #WhatsAppBusiness #FunnelsLabs
 
 ## Primer comentario
-Si tienes tienda online: ¿qué haces hoy con quien deja el carrito a medias?
+Si cuenta con tienda en línea, ¿qué acción realiza hoy ante un carrito abandonado?

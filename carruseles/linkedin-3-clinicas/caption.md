@@ -1,16 +1,16 @@
-# Post LinkedIn — C3 · Clínicas: del «hola, ¿precio?» a la cita
+# Post LinkedIn — C3 · Clínicas: de la consulta a la cita
 
 Palabra clave: AGENTE
 
-«Hola, ¿cuánto cuesta?» Muchas clínicas responden solo el precio, y el paciente no vuelve a escribir.
+«Hola, ¿cuánto cuesta?» Muchas clínicas responden solo el valor, y el paciente no vuelve a escribir.
 
-Así lo trabajamos en 5 mensajes: precio y qué incluye, una pregunta sobre su caso, dos horarios para elegir y confirmación con recordatorio.
+Un flujo de 5 mensajes mejora el resultado: precio y alcance del servicio, una pregunta sobre el caso, dos horarios disponibles y confirmación con recordatorio.
 
-La clave: responder y preguntar. Nunca dejar el chat en un callejón sin salida.
+El principio: responder y preguntar, siempre con un siguiente paso claro.
 
-¿Tienes una clínica? Comenta AGENTE y vemos cómo quedaría en la tuya.
+Si dirige una clínica y desea ver cómo se adaptaría a su operación, comente AGENTE.
 
 #Clinicas #WhatsAppBusiness #FunnelsLabs
 
 ## Primer comentario
-Si tu clínica recibe consultas por WhatsApp, ¿en cuánto tiempo respondes hoy? Cuéntame y lo vemos juntos.
+¿Cuánto tiempo tarda hoy su clínica en responder una consulta nueva por WhatsApp?

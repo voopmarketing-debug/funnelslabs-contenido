@@ -2,14 +2,15 @@
 
 Palabra clave: AGENTE
 
-El bot de Daniel respondía todo y no vendía nada.
+Un chatbot que responde no es lo mismo que un agente que vende.
 
-Contestaba rápido, pero sonaba a robot y no preguntaba. Le faltaban piezas: calificar, agendar, recordar y dar seguimiento. Al sumarlas, el chat dejó de ser conversación y se volvió cita.
+Un caso: respondía rápido, pero no calificaba, no agendaba ni hacía seguimiento. Al incorporar esas piezas, la conversación pasó a convertirse en citas.
 
-Un agente que vende tiene 7 piezas. ¿Cuántas tiene tu WhatsApp?
-Comenta AGENTE y lo revisamos juntos.
+Un agente comercial efectivo reúne 7 componentes. Es una pieza dentro de un sistema de ventas completo.
+
+Si desea revisar cuántos tiene su operación, comente AGENTE y se lo compartimos.
 
 #WhatsAppBusiness #AgentesDeIA #FunnelsLabs
 
 ## Primer comentario
-¿Cuál de las 7 piezas te falta más hoy? Cuéntame y te digo por dónde empezar.
+¿Cuál de estos componentes considera que falta hoy en su atención por WhatsApp?

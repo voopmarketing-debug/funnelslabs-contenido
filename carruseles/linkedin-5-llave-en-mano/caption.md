@@ -2,15 +2,15 @@
 
 Palabra clave: SISTEMA
 
-Ana pagó 5 herramientas. Vendió cero.
+Una empresa invirtió en cinco herramientas y no obtuvo ventas.
 
-Una para anuncios, otra para el chat, otra para agendar. Ninguna hablaba con la otra. Compró piezas; nadie le armó el sistema.
+Anuncios, chat y agenda funcionaban por separado. Tenía las piezas, pero no un sistema.
 
-Llave en mano es dejar todo conectado y funcionando: atraer, responder, agendar y cerrar.
+Un sistema de ventas llave en mano deja todo conectado y operando: atraer, responder, agendar y cerrar.
 
-¿Cuántas herramientas sueltas tienes? Comenta SISTEMA y lo armamos juntos.
+Si desea evaluar su configuración actual, comente SISTEMA.
 
 #SistemaDeVentas #Embudos #FunnelsLabs
 
 ## Primer comentario
-¿Cuántas herramientas usas hoy para vender y cuántas se hablan entre sí?
+¿Cuántas herramientas utiliza hoy en su proceso comercial y cuántas están integradas entre sí?

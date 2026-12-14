@@ -2,13 +2,13 @@
 
 Palabra clave: LANZAMIENTO
 
-El lanzamiento de Marta salió bien. El día 2 fue un desierto.
+Un lanzamiento exitoso el primer día no garantiza ventas el segundo.
 
-Todo el presupuesto fue al lanzamiento y nada al seguimiento. Un lanzamiento no es un día: es una secuencia. El cliente que no compra hoy, a veces compra el viernes.
+Es frecuente concentrar el presupuesto en el lanzamiento y olvidar el seguimiento. Un lanzamiento es una secuencia, no un evento: quien no compra hoy puede comprar días después.
 
-¿Y tu después del lanzamiento? Comenta LANZAMIENTO y armamos tu secuencia.
+Si desea estructurar la secuencia posterior a su próximo lanzamiento, comente LANZAMIENTO.
 
 #Lanzamientos #Ventas #FunnelsLabs
 
 ## Primer comentario
-¿Qué haces en los 3 días después de lanzar una oferta?
+¿Qué acciones realiza en los tres días posteriores al lanzamiento de una oferta?

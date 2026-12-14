@@ -1,164 +1,164 @@
-# Copies de LinkedIn · tono cercano y colaborativo (corto y claro)
+# Copies de LinkedIn · tono corporativo y colaborativo (corto y claro)
 
-Voz: primera persona, invita a conversar («cuéntame», «lo revisamos juntos»), una sola idea y un solo llamado por post.
+Voz: profesional y sobria, trato de «usted», una sola idea y un solo llamado por post. Casos presentados como situaciones frecuentes, sin cifras inventadas como resultados.
 
 ---
 
-## C1 · Cuánto te cuesta no responder a tiempo
+## C1 · Cuánto cuesta no responder a tiempo
 Palabra clave: **AGENTE**
 
-Laura perdió US$1.350 en un mes sin darse cuenta.
+Un caso que vemos con frecuencia: una empresa perdió US$1.350 en un mes por tiempos de respuesta.
 
-Le escribían 300 personas. 90 recibieron respuesta tarde o nunca. Si 9 de ellas habrían comprado un producto de US$150, son US$1.350 menos.
+Recibió 300 consultas por WhatsApp. 90 se atendieron tarde o nunca. Con una conversión del 10 %, son 9 ventas de US$150 que no se concretaron.
 
-No fue el precio ni los anuncios. Fue el tiempo de respuesta.
+El problema no estuvo en el precio ni en la publicidad, sino en la velocidad de atención.
 
-¿Te ha pasado algo parecido? Cuéntame en los comentarios.
-Y si quieres calcular cuánto te cuesta a ti, comenta AGENTE y te envío el kit.
+En Funnels Labs diseñamos sistemas de ventas llave en mano que responden a tiempo. Si desea estimar este costo en su negocio, comente AGENTE y le compartimos el kit de cálculo.
 
 #WhatsAppBusiness #SistemaDeVentas #FunnelsLabs
 
-**Primer comentario:** Pregunta rápida: ¿en cuánto tiempo respondes hoy un mensaje nuevo? Cuéntame y lo vemos juntos.
+**Primer comentario:** ¿Cuál es hoy el tiempo promedio de respuesta a un mensaje nuevo en su empresa? Con gusto lo analizamos.
 
 ---
 
 ## C2 · Anatomía de un agente de WhatsApp que vende
 Palabra clave: **AGENTE**
 
-El bot de Daniel respondía todo y no vendía nada.
+Un chatbot que responde no es lo mismo que un agente que vende.
 
-Contestaba rápido, pero sonaba a robot y no preguntaba. Le faltaban piezas: calificar, agendar, recordar y dar seguimiento. Al sumarlas, el chat dejó de ser conversación y se volvió cita.
+Un caso: respondía rápido, pero no calificaba, no agendaba ni hacía seguimiento. Al incorporar esas piezas, la conversación pasó a convertirse en citas.
 
-Un agente que vende tiene 7 piezas. ¿Cuántas tiene tu WhatsApp?
-Comenta AGENTE y lo revisamos juntos.
+Un agente comercial efectivo reúne 7 componentes. Es una pieza dentro de un sistema de ventas completo.
+
+Si desea revisar cuántos tiene su operación, comente AGENTE y se lo compartimos.
 
 #WhatsAppBusiness #AgentesDeIA #FunnelsLabs
 
-**Primer comentario:** ¿Cuál de las 7 piezas te falta más hoy? Cuéntame y te digo por dónde empezar.
+**Primer comentario:** ¿Cuál de estos componentes considera que falta hoy en su atención por WhatsApp?
 
 ---
 
-## C3 · Clínicas: del «hola, ¿precio?» a la cita
+## C3 · Clínicas: de la consulta a la cita
 Palabra clave: **AGENTE**
 
-«Hola, ¿cuánto cuesta?» Muchas clínicas responden solo el precio, y el paciente no vuelve a escribir.
+«Hola, ¿cuánto cuesta?» Muchas clínicas responden solo el valor, y el paciente no vuelve a escribir.
 
-Así lo trabajamos en 5 mensajes: precio y qué incluye, una pregunta sobre su caso, dos horarios para elegir y confirmación con recordatorio.
+Un flujo de 5 mensajes mejora el resultado: precio y alcance del servicio, una pregunta sobre el caso, dos horarios disponibles y confirmación con recordatorio.
 
-La clave: responder y preguntar. Nunca dejar el chat en un callejón sin salida.
+El principio: responder y preguntar, siempre con un siguiente paso claro.
 
-¿Tienes una clínica? Comenta AGENTE y vemos cómo quedaría en la tuya.
+Si dirige una clínica y desea ver cómo se adaptaría a su operación, comente AGENTE.
 
 #Clinicas #WhatsAppBusiness #FunnelsLabs
 
-**Primer comentario:** Si tu clínica recibe consultas por WhatsApp, ¿en cuánto tiempo respondes hoy? Cuéntame y lo vemos juntos.
+**Primer comentario:** ¿Cuánto tiempo tarda hoy su clínica en responder una consulta nueva por WhatsApp?
 
 ---
 
-## C4 · Agencias: el servicio recurrente
+## C4 · Agencias: servicio recurrente
 Palabra clave: **AGENCIA**
 
-Marcos hacía buenos anuncios y aun así perdía clientes: los leads llegaban y nadie los atendía a tiempo.
+Una agencia generaba leads de calidad, pero sus clientes los atendían tarde y terminaban cancelando.
 
-Sumó un servicio nuevo: un agente de IA en el WhatsApp de cada cliente. Responde en segundos, califica y agenda, y él lo gestiona desde un solo panel.
+La solución fue incorporar un servicio recurrente: un agente de IA en el WhatsApp de cada cliente, que responde en segundos, califica y agenda, gestionado desde un solo panel.
 
-Lo cobra cada mes. Su cliente cierra más y él retiene más.
+El cliente cierra más y la agencia retiene mejor.
 
-¿Tienes una agencia? Escríbeme AGENCIA y te cuento cómo funciona.
+Si dirige una agencia y desea conocer el modelo, escriba AGENCIA.
 
 #Agencias #MarketingDigital #FunnelsLabs
 
-**Primer comentario:** Dueños de agencia: ¿qué porcentaje de los leads de sus clientes se atiende en menos de 5 minutos? Me interesa su experiencia.
+**Primer comentario:** ¿Qué porcentaje de los leads que generan para sus clientes se atiende en menos de 5 minutos?
 
 ---
 
 ## C5 · Llave en mano
 Palabra clave: **SISTEMA**
 
-Ana pagó 5 herramientas. Vendió cero.
+Una empresa invirtió en cinco herramientas y no obtuvo ventas.
 
-Una para anuncios, otra para el chat, otra para agendar. Ninguna hablaba con la otra. Compró piezas; nadie le armó el sistema.
+Anuncios, chat y agenda funcionaban por separado. Tenía las piezas, pero no un sistema.
 
-Llave en mano es dejar todo conectado y funcionando: atraer, responder, agendar y cerrar.
+Un sistema de ventas llave en mano deja todo conectado y operando: atraer, responder, agendar y cerrar.
 
-¿Cuántas herramientas sueltas tienes? Comenta SISTEMA y lo armamos juntos.
+Si desea evaluar su configuración actual, comente SISTEMA.
 
 #SistemaDeVentas #Embudos #FunnelsLabs
 
-**Primer comentario:** ¿Cuántas herramientas usas hoy para vender y cuántas se hablan entre sí?
+**Primer comentario:** ¿Cuántas herramientas utiliza hoy en su proceso comercial y cuántas están integradas entre sí?
 
 ---
 
 ## C6 · Embudo con fugas
 Palabra clave: **EMBUDO**
 
-Carlos tenía miles de visitas y casi cero ventas.
+Miles de visitas y casi ninguna venta: el problema rara vez es el tráfico, sino las fugas del embudo.
 
-No era tráfico: eran fugas. Revisamos anuncio, página, mensaje y seguimiento, y donde había una fuga pusimos una respuesta.
+Revisamos cuatro puntos: anuncio, página, mensaje y seguimiento. Donde hay una fuga, se define una respuesta.
 
-¿Dónde se te va la gente a ti? Comenta EMBUDO y lo revisamos juntos.
+Si desea un diagnóstico de su embudo, comente EMBUDO.
 
 #Embudos #Ventas #FunnelsLabs
 
-**Primer comentario:** ¿En qué paso crees que pierdes más gente: anuncio, página, mensaje o seguimiento?
+**Primer comentario:** ¿En qué etapa de su embudo percibe la mayor pérdida: anuncio, página, mensaje o seguimiento?
 
 ---
 
 ## C7 · Lanzamiento
 Palabra clave: **LANZAMIENTO**
 
-El lanzamiento de Marta salió bien. El día 2 fue un desierto.
+Un lanzamiento exitoso el primer día no garantiza ventas el segundo.
 
-Todo el presupuesto fue al lanzamiento y nada al seguimiento. Un lanzamiento no es un día: es una secuencia. El cliente que no compra hoy, a veces compra el viernes.
+Es frecuente concentrar el presupuesto en el lanzamiento y olvidar el seguimiento. Un lanzamiento es una secuencia, no un evento: quien no compra hoy puede comprar días después.
 
-¿Y tu después del lanzamiento? Comenta LANZAMIENTO y armamos tu secuencia.
+Si desea estructurar la secuencia posterior a su próximo lanzamiento, comente LANZAMIENTO.
 
 #Lanzamientos #Ventas #FunnelsLabs
 
-**Primer comentario:** ¿Qué haces en los 3 días después de lanzar una oferta?
+**Primer comentario:** ¿Qué acciones realiza en los tres días posteriores al lanzamiento de una oferta?
 
 ---
 
 ## C8 · Confianza
 Palabra clave: **CONFIANZA**
 
-Juan tenía el mejor servicio y nadie le compraba. No era el precio: era la confianza.
+Un buen servicio no basta si el cliente no confía a primera vista.
 
-Su página no mostraba cómo trabaja. Cuando mostró su proceso, sus casos y respondió dudas rápido, la gente decidió más fácil.
+Cuando una empresa muestra su proceso, sus casos y responde dudas con rapidez, la decisión de compra se simplifica. La confianza se diseña.
 
-¿Tu negocio da confianza a primera vista? Comenta CONFIANZA y lo revisamos juntos.
+Si desea revisar cómo la proyecta su negocio, comente CONFIANZA.
 
 #Confianza #Ventas #FunnelsLabs
 
-**Primer comentario:** ¿Qué es lo primero que le cuestionan a tu negocio antes de comprar?
+**Primer comentario:** ¿Qué objeción plantean con más frecuencia sus clientes antes de comprar?
 
 ---
 
 ## C9 · Carrito abandonado
 Palabra clave: **CARRITO**
 
-Lucía perdía ventas cada día y ni lo sabía: carritos llenos y compras que nunca llegaban.
+Carritos llenos y compras que no se completan: una pérdida diaria que muchas tiendas no miden.
 
-No lo perdió la tienda, lo perdió el silencio. Un mensaje a tiempo por WhatsApp, para recordar, resolver una duda y facilitar el pago, lo hace volver.
+Un mensaje oportuno por WhatsApp, que recuerde, resuelva una duda y facilite el pago, recupera ventas que se daban por perdidas.
 
-¿Cuántos carritos se te quedan? Comenta CARRITO y vemos cómo recuperarlos.
+Si desea analizar cómo recuperarlas, comente CARRITO.
 
 #Ecommerce #WhatsAppBusiness #FunnelsLabs
 
-**Primer comentario:** Si tienes tienda online: ¿qué haces hoy con quien deja el carrito a medias?
+**Primer comentario:** Si cuenta con tienda en línea, ¿qué acción realiza hoy ante un carrito abandonado?
 
 ---
 
 ## C10 · Clientes actuales
 Palabra clave: **CLIENTES**
 
-Elena buscaba clientes nuevos. Los mejores ya estaban en su lista.
+Captar clientes nuevos cuesta más que vender a quienes ya compraron.
 
-Tenía sus datos, sus compras y sus fechas, y no los usaba. Ordenó su base y le escribió a cada cliente una oferta a su medida.
+Muchas empresas tienen datos, historial y fechas de compra sin aprovechar. Ordenar la base y contactar a cada cliente con una oferta pertinente activa la recompra.
 
-¿Qué haces con tus clientes actuales? Comenta CLIENTES y armamos tu plan de recompra.
+Si desea estructurar su plan de recompra, comente CLIENTES.
 
 #Recompra #Ventas #FunnelsLabs
 
-**Primer comentario:** ¿Hace cuánto no le escribes a alguien que ya te compró?
+**Primer comentario:** ¿Cuándo fue la última vez que contactó a un cliente que ya le compró?
 

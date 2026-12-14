@@ -2,13 +2,13 @@
 
 Palabra clave: CLIENTES
 
-Elena buscaba clientes nuevos. Los mejores ya estaban en su lista.
+Captar clientes nuevos cuesta más que vender a quienes ya compraron.
 
-Tenía sus datos, sus compras y sus fechas, y no los usaba. Ordenó su base y le escribió a cada cliente una oferta a su medida.
+Muchas empresas tienen datos, historial y fechas de compra sin aprovechar. Ordenar la base y contactar a cada cliente con una oferta pertinente activa la recompra.
 
-¿Qué haces con tus clientes actuales? Comenta CLIENTES y armamos tu plan de recompra.
+Si desea estructurar su plan de recompra, comente CLIENTES.
 
 #Recompra #Ventas #FunnelsLabs
 
 ## Primer comentario
-¿Hace cuánto no le escribes a alguien que ya te compró?
+¿Cuándo fue la última vez que contactó a un cliente que ya le compró?

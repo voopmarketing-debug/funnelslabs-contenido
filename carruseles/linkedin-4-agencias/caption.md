@@ -1,16 +1,16 @@
-# Post LinkedIn — C4 · Agencias: el servicio recurrente
+# Post LinkedIn — C4 · Agencias: servicio recurrente
 
 Palabra clave: AGENCIA
 
-Marcos hacía buenos anuncios y aun así perdía clientes: los leads llegaban y nadie los atendía a tiempo.
+Una agencia generaba leads de calidad, pero sus clientes los atendían tarde y terminaban cancelando.
 
-Sumó un servicio nuevo: un agente de IA en el WhatsApp de cada cliente. Responde en segundos, califica y agenda, y él lo gestiona desde un solo panel.
+La solución fue incorporar un servicio recurrente: un agente de IA en el WhatsApp de cada cliente, que responde en segundos, califica y agenda, gestionado desde un solo panel.
 
-Lo cobra cada mes. Su cliente cierra más y él retiene más.
+El cliente cierra más y la agencia retiene mejor.
 
-¿Tienes una agencia? Escríbeme AGENCIA y te cuento cómo funciona.
+Si dirige una agencia y desea conocer el modelo, escriba AGENCIA.
 
 #Agencias #MarketingDigital #FunnelsLabs
 
 ## Primer comentario
-Dueños de agencia: ¿qué porcentaje de los leads de sus clientes se atiende en menos de 5 minutos? Me interesa su experiencia.
+¿Qué porcentaje de los leads que generan para sus clientes se atiende en menos de 5 minutos?
