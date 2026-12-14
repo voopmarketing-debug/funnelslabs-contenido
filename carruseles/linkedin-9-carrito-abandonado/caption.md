@@ -1,16 +1,14 @@
-# Post LinkedIn — linkedin-9-carrito-abandonado
+# Post LinkedIn — C9 · Carrito abandonado
 
-Lucía perdía ventas cada día y ni lo sabía: carritos llenos, compras que nunca llegaban.
+Palabra clave: CARRITO
 
-El cliente elegía, se distraía y se iba.
+Lucía perdía ventas cada día y ni lo sabía: carritos llenos y compras que nunca llegaban.
 
-No lo perdió la tienda. Lo perdió el silencio.
+No lo perdió la tienda, lo perdió el silencio. Un mensaje a tiempo por WhatsApp, para recordar, resolver una duda y facilitar el pago, lo hace volver.
 
-Un mensaje a tiempo por WhatsApp lo hace volver: recordar, resolver una duda y facilitar el pago.
+¿Cuántos carritos se te quedan? Comenta CARRITO y vemos cómo recuperarlos.
 
-¿Cuántos carritos se te quedan? Comenta CARRITO y te muestro cómo recuperarlos.
-
-#Ecommerce #WhatsAppBusiness #Ventas #FunnelsLabs
+#Ecommerce #WhatsAppBusiness #FunnelsLabs
 
 ## Primer comentario
 Si tienes tienda online: ¿qué haces hoy con quien deja el carrito a medias?

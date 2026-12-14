@@ -1,16 +1,16 @@
-# Post LinkedIn — linkedin-5-llave-en-mano
+# Post LinkedIn — C5 · Llave en mano
+
+Palabra clave: SISTEMA
 
 Ana pagó 5 herramientas. Vendió cero.
 
-Una para anuncios. Otra para el chat. Otra para agendar. Ninguna hablaba con la otra.
+Una para anuncios, otra para el chat, otra para agendar. Ninguna hablaba con la otra. Compró piezas; nadie le armó el sistema.
 
-El problema no era una herramienta. Era que nadie las conectó.
+Llave en mano es dejar todo conectado y funcionando: atraer, responder, agendar y cerrar.
 
-Llave en mano es eso: todo diseñado, conectado y funcionando. Atrae, responde, agenda y cierra, en un solo sistema listo para vender.
+¿Cuántas herramientas sueltas tienes? Comenta SISTEMA y lo armamos juntos.
 
-¿Tienes herramientas sueltas? Comenta SISTEMA y te cuento cómo lo armamos.
-
-#SistemaDeVentas #Embudos #Automatizacion #FunnelsLabs
+#SistemaDeVentas #Embudos #FunnelsLabs
 
 ## Primer comentario
-¿Cuántas herramientas usas hoy para vender y cuántas se hablan entre sí? Cuéntame el número.
+¿Cuántas herramientas usas hoy para vender y cuántas se hablan entre sí?

@@ -9,20 +9,19 @@ Un carrusel por red. Cada red tiene su propio copy, primer comentario y respuest
 **Perfil que publica:** CEO de Funnels Labs · **Palabra clave:** AGENTE
 
 ### Copy
-Este mes, Laura perdió US$1.350 sin saberlo.
+Laura perdió US$1.350 en un mes sin darse cuenta.
 
-Recibía 300 mensajes al mes. 90 se respondían tarde o nunca. Si 9 de esos clientes habrían comprado un producto de US$150, son US$1.350 que se quedaron en el camino.
+Le escribían 300 personas. 90 recibieron respuesta tarde o nunca. Si 9 de ellas habrían comprado un producto de US$150, son US$1.350 menos.
 
-No fue el precio ni la publicidad. Fue la velocidad de respuesta.
+No fue el precio ni los anuncios. Fue el tiempo de respuesta.
 
-Hoy, un agente de IA puede responder en segundos, 24/7, con el tono de tu marca.
+¿Te ha pasado algo parecido? Cuéntame en los comentarios.
+Y si quieres calcular cuánto te cuesta a ti, comenta AGENTE y te envío el kit.
 
-¿Cuánto pierdes tú? Comenta AGENTE y te envío el kit para calcularlo.
-
-#WhatsAppBusiness #VentasConIA #SistemaDeVentas #Emprendedores #FunnelsLabs
+#WhatsAppBusiness #SistemaDeVentas #FunnelsLabs
 
 ### Primer comentario (fijar)
-¿Cuántos mensajes se te quedan sin responder al mes? Cuéntame el número, aunque sea aproximado, y te ayudo a hacer la cuenta.
+Pregunta rápida: ¿en cuánto tiempo respondes hoy un mensaje nuevo? Cuéntame y lo vemos juntos.
 
 ### Respuesta por mensaje a quien comente AGENTE
 Hola, [nombre]. Gracias por comentar 🙌

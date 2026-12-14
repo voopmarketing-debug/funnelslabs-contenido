@@ -1,16 +1,17 @@
-# Post LinkedIn — C1 · Cuánto te cuesta no responder a tiempo (6 slides)
+# Post LinkedIn — C1 · Cuánto te cuesta no responder a tiempo
 
-Este mes, Laura perdió US$1.350 sin saberlo. (Ejemplo ilustrativo.)
+Palabra clave: AGENTE
 
-Recibía 300 mensajes al mes. 90 se respondían tarde o nunca. Si 9 de esos clientes habrían comprado un producto de US$150, son US$1.350 que se quedaron en el camino.
+Laura perdió US$1.350 en un mes sin darse cuenta.
 
-No fue el precio ni la publicidad. Fue la velocidad de respuesta.
+Le escribían 300 personas. 90 recibieron respuesta tarde o nunca. Si 9 de ellas habrían comprado un producto de US$150, son US$1.350 menos.
 
-Hoy, un agente de IA puede responder en segundos, 24/7, con el tono de tu marca.
+No fue el precio ni los anuncios. Fue el tiempo de respuesta.
 
-¿Cuánto pierdes tú? Comenta AGENTE y te envío el kit para calcularlo.
+¿Te ha pasado algo parecido? Cuéntame en los comentarios.
+Y si quieres calcular cuánto te cuesta a ti, comenta AGENTE y te envío el kit.
 
-#WhatsAppBusiness #VentasConIA #SistemaDeVentas #Emprendedores #FunnelsLabs
+#WhatsAppBusiness #SistemaDeVentas #FunnelsLabs
 
 ## Primer comentario
-¿Cuántos mensajes se te quedan sin responder al mes? Cuéntame el número, aunque sea aproximado, y te ayudo a hacer la cuenta.
+Pregunta rápida: ¿en cuánto tiempo respondes hoy un mensaje nuevo? Cuéntame y lo vemos juntos.

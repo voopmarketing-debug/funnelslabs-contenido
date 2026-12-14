@@ -1,16 +1,14 @@
-# Post LinkedIn — linkedin-6-embudo-con-fugas
+# Post LinkedIn — C6 · Embudo con fugas
 
-Carlos tenía miles de visitas. Casi cero ventas.
+Palabra clave: EMBUDO
 
-La gente entraba, miraba y se iba. Nadie les preguntaba nada.
+Carlos tenía miles de visitas y casi cero ventas.
 
-No tenía un problema de tráfico. Tenía un embudo con fugas.
+No era tráfico: eran fugas. Revisamos anuncio, página, mensaje y seguimiento, y donde había una fuga pusimos una respuesta.
 
-Revisamos cada paso: anuncio, página, mensaje y seguimiento. Donde había una fuga, pusimos una respuesta.
+¿Dónde se te va la gente a ti? Comenta EMBUDO y lo revisamos juntos.
 
-¿Dónde se te va la gente? Comenta EMBUDO y lo revisamos juntos.
-
-#Embudos #Ventas #MarketingDigital #FunnelsLabs
+#Embudos #Ventas #FunnelsLabs
 
 ## Primer comentario
 ¿En qué paso crees que pierdes más gente: anuncio, página, mensaje o seguimiento?

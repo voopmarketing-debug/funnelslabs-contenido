@@ -1,16 +1,14 @@
-# Post LinkedIn — linkedin-10-clientes-actuales
+# Post LinkedIn — C10 · Clientes actuales
+
+Palabra clave: CLIENTES
 
 Elena buscaba clientes nuevos. Los mejores ya estaban en su lista.
 
-Tenía sus datos, sus compras y sus fechas. No los usaba.
-
-Venderle a quien ya te compró suele ser más fácil que encontrar a alguien nuevo.
-
-Ordenó sus clientes y les escribió una oferta a su medida. Un cliente contento compra otra vez... si le escribes.
+Tenía sus datos, sus compras y sus fechas, y no los usaba. Ordenó su base y le escribió a cada cliente una oferta a su medida.
 
 ¿Qué haces con tus clientes actuales? Comenta CLIENTES y armamos tu plan de recompra.
 
-#Recompra #CRM #Ventas #FunnelsLabs
+#Recompra #Ventas #FunnelsLabs
 
 ## Primer comentario
 ¿Hace cuánto no le escribes a alguien que ya te compró?

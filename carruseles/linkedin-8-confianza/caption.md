@@ -1,16 +1,14 @@
-# Post LinkedIn — linkedin-8-confianza
+# Post LinkedIn — C8 · Confianza
 
-Juan tenía el mejor servicio. Nadie le compraba. No era el precio: era la confianza.
+Palabra clave: CONFIANZA
 
-Su página no mostraba su proceso ni cómo trabaja.
+Juan tenía el mejor servicio y nadie le compraba. No era el precio: era la confianza.
 
-Comprar es un acto de confianza. Hay que facilitarlo.
+Su página no mostraba cómo trabaja. Cuando mostró su proceso, sus casos y respondió dudas rápido, la gente decidió más fácil.
 
-Mostró su proceso, sus casos y respondió dudas en minutos. Cuando el cliente entiende, decide más rápido.
+¿Tu negocio da confianza a primera vista? Comenta CONFIANZA y lo revisamos juntos.
 
-¿Tu negocio genera confianza? Comenta CONFIANZA y revisamos tu proceso.
-
-#Confianza #Ventas #Marca #FunnelsLabs
+#Confianza #Ventas #FunnelsLabs
 
 ## Primer comentario
 ¿Qué es lo primero que le cuestionan a tu negocio antes de comprar?
