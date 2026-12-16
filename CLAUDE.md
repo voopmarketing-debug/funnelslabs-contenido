@@ -7,3 +7,5 @@ Para carruseles de LinkedIn usa el estilo guardado en `estilo/linkedin-3d/ESTILO
 Carruseles LinkedIn 3D: nunca repetir imágenes entre posts; mira y actualiza `estilo/linkedin-3d/IMAGENES-USADAS.md`.
 
 Biblioteca interna de iconos 3D: `estilo/linkedin-3d/BIBLIOTECA.md` (vista previa `biblioteca.png`). Úsala siempre que crees contenido nuevo y respeta `IMAGENES-USADAS.md`.
+
+Historias de Instagram (formato «Responde esta historia con PALABRA»): `historias/README.md` (motor: `historias/generar.py`, render: `historias/render.cjs`).
