@@ -15,6 +15,7 @@ Las portadas salen de la página 1 de cada PDF de `guias/` (`pdftoppm`), guardad
 | 03-carrusel | CARRUSEL | `guias/Guia-Crear-Carruseles-con-IA-FunnelsLabs.pdf` (9) |
 | 04-skills | SKILLS | `guias/Guia-Instalar-find-skills-FunnelsLabs.pdf` (7) |
 | 05-instagram | INSTAGRAM | `guias/Guia-Conectar-Claude-a-Instagram-FunnelsLabs.pdf` (7) |
+| 06-agentes | AGENTES | **Pack de 4 agentes con Claude:** `guias/Pack-Agentes-Claude-FunnelsLabs.zip` + `guias/Guia-Pack-Agentes-Claude-FunnelsLabs.pdf` (7 págs.). Es la oferta principal. |
 
 ## Mensaje de respuesta por DM (cambia la guía y el enlace)
 Hola, [nombre]. Gracias por responder 🙌
@@ -27,3 +28,6 @@ Cuéntame algo para orientarte mejor: ¿qué negocio tienes y qué quieres logra
 - Zona segura: el contenido queda entre ~260 px y ~1620 px, para no chocar con la barra de Instagram.
 - Diseño: negro #0A0A0A, verde lima #B5FF2B, Montserrat. Sin imágenes 3D (no afecta `IMAGENES-USADAS.md`).
 - El número de páginas del distintivo sale de `pdfinfo` de cada guía: si cambias el PDF, actualiza `generar.py`.
+
+## Oferta principal: Pack de 4 agentes
+La serie `06-agentes` regala el pack de skills de `pack-agentes/` (carruseles, historias, video y demos web). Se generó con la skill `agente-historias` del propio pack (`pack-agentes/agente-historias/scripts/historia.py`).

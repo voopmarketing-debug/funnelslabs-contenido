@@ -1,0 +1,13 @@
+{
+  "nombre": "Tu Marca",
+  "usuario": "@tumarca",
+  "fuente": "Montserrat",
+  "colores": {
+    "fondo": "#0A0A0A",
+    "texto": "#FFFFFF",
+    "acento": "#B5FF2B",
+    "texto_sobre_acento": "#0A0A0A",
+    "acento2": "#C9A9FF"
+  },
+  "logo": ""
+}

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Pack de 4 agentes con Claude para vender más — Funnels Labs</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+:root{--ink:#0a0a0a;--muted:#4a4a43;--faint:#8a8a82;--line:#e3e3dc;--lime:#b5ff2b;--claude:#d97757;--paper:#fbfbf8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Montserrat",Arial,sans-serif;color:var(--ink);font-size:10.5pt;line-height:1.55}
+.page{width:210mm;height:297mm;padding:20mm 18mm 16mm;position:relative;page-break-after:always;background:var(--paper);display:flex;flex-direction:column}
+.page:last-child{page-break-after:auto}
+.hdr{display:flex;justify-content:space-between;font-size:7.5pt;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--faint);margin-bottom:12mm}
+.hdr b{color:var(--ink);display:flex;align-items:center;gap:6px}.hdr b i{width:7px;height:7px;border-radius:9px;background:var(--lime)}
+.ftr{margin-top:auto;display:flex;justify-content:space-between;font-size:7.5pt;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);border-top:1px solid var(--line);padding-top:4mm}
+h1{font-size:34pt;font-weight:800;letter-spacing:-0.04em;line-height:1.02}
+h2{font-size:19pt;font-weight:800;letter-spacing:-0.03em;line-height:1.1;margin-bottom:4mm}
+h3{font-size:11.5pt;font-weight:800;margin:5mm 0 2mm}
+p{color:var(--muted);margin-bottom:3mm}
+.mark{background:linear-gradient(transparent 58%,var(--lime) 58%,var(--lime) 92%,transparent 92%)}
+.step{display:inline-block;align-self:flex-start;background:var(--ink);color:var(--lime);font-weight:800;font-size:8pt;letter-spacing:.14em;border-radius:5px;padding:3px 8px;margin-bottom:3mm}
+ol,ul{margin:1mm 0 3mm 5mm;color:var(--muted)} li{margin-bottom:1.6mm;padding-left:1mm}
+li b, p b{color:var(--ink)}
+.box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:5mm 6mm;margin:3mm 0}
+.tip{background:#f3ffe0;border:1px solid #d7f5a6;border-radius:10px;padding:4mm 6mm;margin:3mm 0;font-size:9.5pt}
+.warn{background:#fff4ef;border:1px solid #f3cfc0;border-radius:10px;padding:4mm 6mm;margin:3mm 0;font-size:9.5pt}
+.tip b,.warn b{color:var(--ink)}
+.path{font-weight:700;color:var(--ink);background:#efefe8;border-radius:4px;padding:0 4px}
+table{width:100%;border-collapse:collapse;font-size:9pt;margin:2mm 0 3mm}
+th{text-align:left;font-size:7.5pt;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);border-bottom:1px solid var(--ink);padding:2mm 2mm}
+td{border-bottom:1px solid var(--line);padding:2.4mm 2mm;vertical-align:top;color:var(--muted)} td b{color:var(--ink)}
+.code{background:var(--ink);color:#e9ffc2;border-radius:8px;padding:3.5mm 5mm;margin:2mm 0 3mm;font-family:"Courier New",monospace;font-weight:700;font-size:9pt;line-height:1.5;word-break:break-all}
+.line{border-bottom:1.5px solid #bdbdb4;height:9mm;margin:1mm 0 0}
+.lbl{font-size:9pt;font-weight:700;color:var(--ink);margin-top:3mm}
+.prompt{background:var(--ink);color:#fff;border-radius:8px;padding:3.5mm 5mm;margin:2mm 0;font-size:9.5pt}
+.check li{list-style:none;margin-left:-5mm;padding-left:7mm;position:relative}
+.check li::before{content:"";position:absolute;left:0;top:1.6mm;width:3.2mm;height:3.2mm;border:1.5px solid var(--ink);border-radius:3px}
+</style></head><body>
+<section class="page" style="background:var(--ink);color:#fff">
+  <div class="hdr" style="color:#8a8a82"><b style="color:#fff"><i></i>Funnels Labs</b><span>Pack gratis</span></div>
+  <div style="margin-top:38mm"><div style="font-size:14pt;font-weight:300">Guía de instalación y uso</div>
+    <h1 style="font-size:44pt;color:#fff;margin-top:3mm">4 agentes<br>con <span style="color:var(--lime)">Claude</span><br>para vender más</h1>
+    <p style="color:#bdbdb5;font-size:12pt;margin-top:8mm;max-width:140mm">Carruseles, historias, reels y páginas web demo con tu marca. Instálalos una vez y pídele a Claude lo que necesites.</p></div>
+  <div style="margin-top:auto;display:flex;gap:4mm;flex-wrap:wrap"><span style="border:1px solid #3a3a36;border-radius:99px;padding:2mm 4mm;font-size:8.5pt;color:#d8d8d0">1. Instala</span><span style="border:1px solid #3a3a36;border-radius:99px;padding:2mm 4mm;font-size:8.5pt;color:#d8d8d0">2. Tu marca</span><span style="border:1px solid #3a3a36;border-radius:99px;padding:2mm 4mm;font-size:8.5pt;color:#d8d8d0">3. Carruseles</span><span style="border:1px solid #3a3a36;border-radius:99px;padding:2mm 4mm;font-size:8.5pt;color:#d8d8d0">4. Historias y reels</span><span style="border:1px solid #3a3a36;border-radius:99px;padding:2mm 4mm;font-size:8.5pt;color:#d8d8d0">5. Demos web</span><span style="border:1px solid #3a3a36;border-radius:99px;padding:2mm 4mm;font-size:8.5pt;color:#d8d8d0">6. Plan semanal</span></div>
+  <div class="ftr" style="border-color:#2a2a2a;margin-top:10mm"><span>@funnelslabs</span><span>Funnels Labs</span></div>
+</section>
+<section class="page"><div class="hdr"><b><i></i>Funnels Labs</b><span>Paso 1</span></div>
+  <span class="step">PASO 1</span>
+  <h2>Instala el pack <span class="mark">en 2 minutos</span></h2>
+  <p>El pack son 4 carpetas (<span class="path">agente-carruseles</span>, <span class="path">agente-historias</span>, <span class="path">agente-video</span> y <span class="path">agente-demos-web</span>). Cada una es una skill de Claude Code.</p>
+  <h3>Lo que necesitas en tu computador</h3>
+  <table><tr><th>Herramienta</th><th>Para qué</th><th>Cómo instalarla</th></tr>
+  <tr><td><b>Claude Code</b></td><td>Es el agente que usa las skills.</td><td>Terminal o app de escritorio, con una carpeta de trabajo abierta.</td></tr>
+  <tr><td><b>Node.js + Playwright</b></td><td>Convierte las piezas en imágenes y video.</td><td><span class="path">npm i -g playwright</span> y luego <span class="path">npx playwright install chromium</span></td></tr>
+  <tr><td><b>Python 3</b></td><td>Genera las piezas desde tu marca.</td><td>Ya viene en Mac y Linux. En Windows: python.org.</td></tr>
+  <tr><td><b>ffmpeg</b></td><td>Arma los videos MP4.</td><td>Mac: <span class="path">brew install ffmpeg</span></td></tr>
+  <tr><td><b>poppler</b> (opcional)</td><td>Usa la portada de tu PDF en las historias.</td><td>Mac: <span class="path">brew install poppler</span></td></tr></table>
+  <h3>Instalación</h3>
+  <ol><li>Descomprime el pack.</li><li>Copia las 4 carpetas <span class="path">agente-*</span> a <span class="path">~/.claude/skills/</span> (para todos tus proyectos) o a <span class="path">.claude/skills/</span> dentro de un proyecto.</li><li>Abre Claude Code en tu carpeta de trabajo. Las skills se activan solas cuando pides algo parecido.</li></ol>
+  <div class="tip"><b>Tip:</b> si no sabes si quedó bien, pregúntale a Claude: «¿qué skills tienes disponibles?». Deben aparecer las cuatro.</div>
+  <div class="ftr"><span>@funnelslabs</span><span>02</span></div></section>
+<section class="page"><div class="hdr"><b><i></i>Funnels Labs</b><span>Paso 2</span></div>
+  <span class="step">PASO 2</span>
+  <h2>Configura <span class="mark">tu marca</span></h2>
+  <p>Una sola vez. Copia <span class="path">marca.ejemplo.json</span> a tu carpeta de trabajo como <span class="path">marca.json</span> y cámbiale los datos. Todas las skills lo leen.</p>
+  <div class="code">{ "nombre": "Tu Marca", "usuario": "@tumarca",<br>&nbsp;&nbsp;"fuente": "Montserrat",<br>&nbsp;&nbsp;"colores": { "fondo": "#0A0A0A", "texto": "#FFFFFF",<br>&nbsp;&nbsp;&nbsp;&nbsp;"acento": "#B5FF2B", "texto_sobre_acento": "#0A0A0A",<br>&nbsp;&nbsp;&nbsp;&nbsp;"acento2": "#C9A9FF" }, "logo": "" }</div>
+  <table><tr><th>Campo</th><th>Qué poner</th></tr>
+  <tr><td><b>nombre / usuario</b></td><td>El nombre de tu marca y tu @ de Instagram.</td></tr>
+  <tr><td><b>fuente</b></td><td>Cualquier fuente de Google Fonts (Montserrat, Poppins, Inter…).</td></tr>
+  <tr><td><b>fondo / texto</b></td><td>Fondo oscuro con texto claro, o fondo claro con texto oscuro. Funcionan ambos.</td></tr>
+  <tr><td><b>acento</b></td><td>El color que te identifica: botones, resaltados y palabras clave.</td></tr>
+  <tr><td><b>texto_sobre_acento</b></td><td>Oscuro si el acento es claro; claro si el acento es oscuro. Así siempre se lee.</td></tr>
+  <tr><td><b>acento2</b></td><td>Un segundo color para detalles.</td></tr>
+  <tr><td><b>logo</b></td><td>Opcional: ruta a un PNG. Si no lo pones, usa la inicial de tu marca.</td></tr></table>
+  <div class="warn"><b>Importante:</b> si Claude no encuentra <span class="path">marca.json</span>, te pedirá estos datos y lo creará por ti. No necesitas escribirlo a mano.</div>
+  <div class="ftr"><span>@funnelslabs</span><span>03</span></div></section>
+<section class="page"><div class="hdr"><b><i></i>Funnels Labs</b><span>Paso 3</span></div>
+  <span class="step">PASO 3</span>
+  <h2>Agente de <span class="mark">carruseles</span></h2>
+  <p>Escribe el copy, diseña con tu marca, exporta un PNG por slide y te deja el caption con un primer comentario.</p>
+  <h3>Qué decirle</h3>
+  <div class="prompt">Hazme un carrusel de 6 slides, en formato storytelling, sobre por qué los clientes no vuelven a comprar. Termina con CTA: «comenta GUIA».</div>
+  <h3>Qué recibes</h3>
+  <ul><li>Un carrusel de 6 slides en <span class="path">carruseles/&lt;tema&gt;/slide-01.png…</span> (1080×1350).</li><li>Un <span class="path">caption.md</span> con gancho, valor, llamado y máximo 5 hashtags.</li><li>Un primer comentario en forma de pregunta, para abrir conversación.</li></ul>
+  <h3>Cómo sacarle más provecho</h3>
+  <ul><li><b>Storytelling en 6 cards:</b> historia, problema, error, solución, cambio y CTA. Es la estructura que más retiene.</li><li><b>Un solo llamado:</b> comentar una palabra, guardar o escribirte.</li><li><b>Revisa los datos:</b> si Claude deja <span class="path">[DATO]</span>, pon tu cifra real. No publiques números inventados.</li></ul>
+  <div class="tip"><b>Tip:</b> pídele «tres ganchos distintos para la portada» y elige el que te pare el dedo.</div>
+  <div class="ftr"><span>@funnelslabs</span><span>04</span></div></section>
+<section class="page"><div class="hdr"><b><i></i>Funnels Labs</b><span>Paso 4</span></div>
+  <span class="step">PASO 4</span>
+  <h2>Historias y reels que <span class="mark">traen gente al DM</span></h2>
+  <p>El flujo que más conversaciones abre: un <b>reel</b> que atrae, una <b>historia</b> con «Responde con PALABRA» y un <b>recurso gratis</b> que entregas por mensaje.</p>
+  <h3>Agente de historias</h3>
+  <div class="prompt">Crea una historia con la palabra GUIA para regalar mi PDF guia.pdf. El beneficio es calcular cuánto pierdo por no responder a tiempo.</div>
+  <ul><li>Recibes un <b>video de 8 segundos</b> (1080×1920): oferta gratis, portada de tu PDF, 3 beneficios y un campo que escribe la palabra solo.</li><li>También recibes el <b>mensaje de respuesta por DM</b> con el enlace del recurso.</li></ul>
+  <h3>Agente de video</h3>
+  <div class="prompt">Escríbeme el guion de un reel de 25 segundos sobre 3 errores al responder WhatsApp, y hazlo en video. Cierra pidiendo que respondan la historia con GUIA.</div>
+  <ul><li>Recibes el guion <b>a cámara</b> y el guion <b>de texto</b>, y un reel animado en MP4.</li><li>El video sale sin audio: añade música o voz en tu app de edición.</li></ul>
+  <div class="warn"><b>Importante:</b> las respuestas a historias llegan como mensajes. Contéstalas a mano o con tu herramienta de automatización. Y regala algo real: sin recurso no hay historia.</div>
+  <div class="ftr"><span>@funnelslabs</span><span>05</span></div></section>
+<section class="page"><div class="hdr"><b><i></i>Funnels Labs</b><span>Paso 5</span></div>
+  <span class="step">PASO 5</span>
+  <h2>Agente de <span class="mark">demos web</span></h2>
+  <p>Llega a un prospecto con algo hecho: «te armé cómo se vería tu página». Es la manera más rápida de abrir una conversación de venta.</p>
+  <h3>Qué decirle</h3>
+  <div class="prompt">Hazme una demo de página web para una clínica dental en Medellín. Servicios: valoración, limpieza, diseño de sonrisa y ortodoncia. WhatsApp 57300…</div>
+  <h3>Qué recibes</h3>
+  <ul><li>Una página de una sola página (<span class="path">index.html</span>) con tus colores, adaptable a celular y con botón de WhatsApp.</li><li>Dos capturas: escritorio y móvil, para enviarlas por mensaje.</li><li>El <b>mensaje de presentación</b> y cómo llevar la conversación hasta el cierre.</li></ul>
+  <h3>Reglas de oro</h3>
+  <ul><li>La demo lleva una franja que dice que <b>no es el sitio oficial</b>. Déjala.</li><li><b>No inventes testimonios ni cifras.</b> Si no tienes reseñas reales, la sección no aparece.</li><li>No uses el logo ni las fotos del negocio sin permiso.</li><li>Define tu precio y alcance antes de la llamada.</li></ul>
+  <div class="tip"><b>Tip:</b> envía una sola demo personalizada por conversación. Una demo bien hecha vale más que diez genéricas.</div>
+  <div class="ftr"><span>@funnelslabs</span><span>06</span></div></section>
+<section class="page"><div class="hdr"><b><i></i>Funnels Labs</b><span>Paso 6</span></div>
+  <span class="step">PASO 6</span>
+  <h2>Tu plan <span class="mark">de la semana</span></h2>
+  <p>Con las cuatro skills, una semana de contenido y prospección cabe en pocas horas:</p>
+  <table><tr><th>Día</th><th>Qué hacer</th><th>Skill</th></tr>
+  <tr><td><b>Lunes</b></td><td>Define el recurso gratis de la semana (PDF, plantilla o lista) y la palabra clave.</td><td>—</td></tr>
+  <tr><td><b>Martes</b></td><td>Crea y publica el carrusel que lleva al recurso.</td><td>agente-carruseles</td></tr>
+  <tr><td><b>Miércoles</b></td><td>Graba o crea el reel y súbelo.</td><td>agente-video</td></tr>
+  <tr><td><b>Miércoles</b></td><td>Sube la historia «Responde con PALABRA» y envía el recurso por DM.</td><td>agente-historias</td></tr>
+  <tr><td><b>Jueves</b></td><td>Prepara 2 demos web para prospectos que ya te escribieron.</td><td>agente-demos-web</td></tr>
+  <tr><td><b>Viernes</b></td><td>Responde mensajes, haz seguimiento y revisa qué publicación trajo más conversaciones.</td><td>—</td></tr></table>
+  <h3>Qué medir</h3>
+  <ul class="check"><li>Cuántas personas responden la historia con la palabra.</li><li>Cuántas de esas conversaciones terminan en una llamada.</li><li>Qué carrusel o reel trajo más respuestas, para repetirlo.</li></ul>
+  <div class="box" style="background:var(--ink);border-color:var(--ink);margin-top:6mm"><h3 style="color:#fff;margin-top:0">¿Prefieres que lo armemos contigo?</h3><p style="color:#d8d8d0;margin:0">En Funnels Labs diseñamos sistemas de ventas llave en mano: atraer, responder, agendar y cerrar. Escríbenos por mensaje directo a <b style="color:var(--lime)">@funnelslabs</b> o agenda directamente:</p><a href="https://funnelslabs.app" style="display:inline-block;margin-top:5mm;background:var(--lime);color:#0b0d0c;text-decoration:none;font-weight:800;font-size:12pt;letter-spacing:.04em;text-transform:uppercase;padding:3.4mm 7mm;border-radius:99px">Agenda tu llamada → funnelslabs.app</a></div>
+  <div class="ftr"><span>@funnelslabs</span><span>07</span></div></section>
+</body></html>

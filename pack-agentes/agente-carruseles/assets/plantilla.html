@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Carrusel TU MARCA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  /* Tokens de marca — ver references/marca.md */
+  :root {
+    /* === TOKENS DE MARCA (los reescribe scripts/aplicar_marca.py desde marca.json) === */
+    --bg: #ffffff;            /* fondo */
+    --ink: #0a0a0a;           /* texto principal */
+    --accent: #b5ff2b;        /* color firma: resaltados, pastillas, botón */
+    --on-accent: #0a0a0a;     /* texto que va SOBRE el color de acento */
+    --accent2: #c9a9ff;       /* acento secundario (cita, subrayado) */
+    --on-accent2: #0a0a0a;
+    --block: #0a0a0a;         /* bloques oscuros (caja de CTA, flechas, números) */
+    --on-block: #ffffff;
+    /* derivados */
+    --surface: color-mix(in srgb, var(--ink) 4%, var(--bg));
+    --border: color-mix(in srgb, var(--ink) 12%, var(--bg));
+    --ink-muted: color-mix(in srgb, var(--ink) 78%, var(--bg));
+    --ink-faint: color-mix(in srgb, var(--ink) 60%, var(--bg));
+    --accent2-ink: color-mix(in srgb, var(--accent2) 55%, var(--ink));
+    --pad: 96px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #d9d9d2; font-family: "Montserrat", Arial, sans-serif; color: var(--ink);
+         display: flex; flex-direction: column; align-items: center; gap: 40px; padding: 40px 0; }
+
+  .slide { position: relative; width: 1080px; height: 1350px; background: var(--bg); overflow: hidden;
+           padding: var(--pad); display: flex; flex-direction: column; }
+  .slide.grid::before { content: ""; position: absolute; inset: 0; opacity: .55; pointer-events: none;
+    background-image: linear-gradient(var(--border) 1px, transparent 1px),
+                      linear-gradient(90deg, var(--border) 1px, transparent 1px);
+    background-size: 54px 54px; }
+  .slide > * { position: relative; }
+
+  /* Cabecera y pie */
+  .top { display: flex; justify-content: space-between; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 14px; font-weight: 700; font-size: 26px; letter-spacing: -0.01em; }
+  .brand i { width: 22px; height: 22px; border-radius: 6px; background: var(--accent); display: block; }
+  .count { font-weight: 600; font-size: 24px; color: var(--ink-faint); font-variant-numeric: tabular-nums; letter-spacing: .08em; }
+  .bottom { margin-top: auto; display: flex; justify-content: space-between; align-items: center;
+            font-weight: 600; font-size: 24px; color: var(--ink-faint); }
+  .arrow { width: 84px; height: 84px; border-radius: 999px; background: var(--block); color: var(--accent);
+           display: flex; align-items: center; justify-content: center; font-size: 40px; font-weight: 700; }
+
+  /* Tipografía */
+  .kicker { font-weight: 600; font-size: 24px; text-transform: uppercase; letter-spacing: .14em; color: var(--accent2-ink); }
+  .pill { display: inline-block; align-self: flex-start; background: var(--accent); color: var(--on-accent); font-weight: 700;
+          font-size: 24px; text-transform: uppercase; letter-spacing: .12em; padding: 12px 24px; border-radius: 999px; }
+  h1 { font-weight: 800; font-size: 112px; line-height: 1.02; letter-spacing: -0.03em; }
+  h2 { font-weight: 700; font-size: 70px; line-height: 1.08; letter-spacing: -0.02em; }
+  p  { font-weight: 500; font-size: 40px; line-height: 1.4; color: var(--ink-muted); }
+  mark { background: var(--accent); color: var(--on-accent); padding: 0 .12em; border-radius: .12em;
+         -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .u-lilac { background: linear-gradient(transparent 62%, var(--accent2) 62%); }
+
+  .stack { display: flex; flex-direction: column; gap: 40px; }
+  .center { margin: auto 0; }
+
+  /* Lista */
+  .list { list-style: none; display: flex; flex-direction: column; gap: 22px; }
+  .list li { display: flex; gap: 28px; align-items: flex-start; background: var(--surface); border: 2px solid var(--border);
+             border-radius: 28px; padding: 30px 34px; font-size: 36px; font-weight: 600; line-height: 1.3; }
+  .list b { flex: none; width: 60px; height: 60px; border-radius: 999px; background: var(--block); color: var(--accent);
+            display: flex; align-items: center; justify-content: center; font-size: 28px; font-variant-numeric: tabular-nums; }
+
+  /* Dato */
+  .big { font-weight: 800; font-size: 260px; line-height: .9; letter-spacing: -0.05em; font-variant-numeric: tabular-nums; }
+  .big span { background: var(--accent); color: var(--on-accent); padding: 0 .06em; border-radius: .06em; }
+
+  /* Cita */
+  .quote { background: var(--accent2); color: var(--on-accent2); border-radius: 36px; padding: 72px 64px; }
+  .quote h2 { font-size: 62px; color: var(--on-accent2); }
+  .quote .who { margin-top: 36px; font-size: 28px; font-weight: 600; color: var(--on-accent2); }
+
+  /* CTA */
+  .slide.cta { background: var(--bg); text-align: center; }
+  .cta-box { background: var(--block); border-radius: 40px; padding: 80px 64px; color: var(--on-block); }
+  .cta-box h2 { color: var(--on-block); font-size: 76px; }
+  .cta-box h2 em { font-style: normal; color: var(--accent); }
+  .cta-box p { color: color-mix(in srgb, var(--on-block) 78%, transparent); margin-top: 28px; }
+  .btn { display: inline-block; margin-top: 48px; background: var(--accent); color: var(--on-accent); font-weight: 800;
+         font-size: 34px; padding: 26px 52px; border-radius: 999px; }
+</style>
+</head>
+<body>
+
+<!-- 1. PORTADA -->
+<section class="slide grid">
+  <div class="top"><div class="brand"><i></i>TU MARCA</div><div class="count">01 / 06</div></div>
+  <div class="stack center">
+    <span class="pill">TU TEMA</span>
+    <h1>Tu funnel no falla. <mark>Falla esto.</mark></h1>
+    <p>5 fugas que hacen que tus leads se enfríen antes de comprar.</p>
+  </div>
+  <div class="bottom"><span>@tumarca</span><span class="arrow">→</span></div>
+</section>
+
+<!-- 2. TEXTO -->
+<section class="slide">
+  <div class="top"><div class="brand"><i></i>TU MARCA</div><div class="count">02 / 06</div></div>
+  <div class="stack center">
+    <span class="kicker">El problema</span>
+    <h2>Respondes en 3 horas. Tu lead ya le escribió a <span class="u-lilac">otro.</span></h2>
+    <p>La velocidad de respuesta pesa más que el precio. Esto es lo que <mark>cambiaríamos</mark>:</p>
+  </div>
+  <div class="bottom"><span>@tumarca</span><span class="arrow">→</span></div>
+</section>
+
+<!-- 3. LISTA -->
+<section class="slide">
+  <div class="top"><div class="brand"><i></i>TU MARCA</div><div class="count">03 / 06</div></div>
+  <div class="stack center">
+    <span class="kicker">Checklist</span>
+    <h2>Lo mínimo para no <mark>perder leads</mark></h2>
+    <ul class="list">
+      <li><b>1</b>Respuesta en menos de 1 minuto</li>
+      <li><b>2</b>Una pregunta de calificación, no cinco</li>
+      <li><b>3</b>Etapas claras en tu CRM</li>
+      <li><b>4</b>Seguimiento a las 24 h</li>
+    </ul>
+  </div>
+  <div class="bottom"><span>@tumarca</span><span class="arrow">→</span></div>
+</section>
+
+<!-- 4. DATO -->
+<section class="slide grid">
+  <div class="top"><div class="brand"><i></i>TU MARCA</div><div class="count">04 / 06</div></div>
+  <div class="stack center">
+    <span class="kicker">El dato</span>
+    <div class="big"><span>[DATO]</span></div>
+    <h2>de los leads compra a quien <mark>responde primero</mark>.</h2>
+  </div>
+  <div class="bottom"><span>@tumarca</span><span class="arrow">→</span></div>
+</section>
+
+<!-- 5. CITA -->
+<section class="slide">
+  <div class="top"><div class="brand"><i></i>TU MARCA</div><div class="count">05 / 06</div></div>
+  <div class="center quote">
+    <h2>"No necesitas más tráfico. Necesitas no dejar escapar el que ya tienes."</h2>
+    <div class="who">— Equipo TU MARCA</div>
+  </div>
+  <div class="bottom"><span>@tumarca</span><span class="arrow">→</span></div>
+</section>
+
+<!-- 6. CTA -->
+<section class="slide cta grid">
+  <div class="top"><div class="brand"><i></i>TU MARCA</div><div class="count">06 / 06</div></div>
+  <div class="center cta-box">
+    <h2>Escribe tu llamado a la <em>acción</em></h2>
+    <p>Una frase que explique qué recibe la persona cuando da el siguiente paso.</p>
+    <span class="btn">Link en bio</span>
+  </div>
+  <div class="bottom" style="justify-content:center"><span>@tumarca · Guárdalo para después</span></div>
+</section>
+
+</body>
+</html>

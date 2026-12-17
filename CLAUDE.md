@@ -9,3 +9,5 @@ Carruseles LinkedIn 3D: nunca repetir imágenes entre posts; mira y actualiza `e
 Biblioteca interna de iconos 3D: `estilo/linkedin-3d/BIBLIOTECA.md` (vista previa `biblioteca.png`). Úsala siempre que crees contenido nuevo y respeta `IMAGENES-USADAS.md`.
 
 Historias de Instagram (formato «Responde esta historia con PALABRA»): `historias/README.md` (motor: `historias/generar.py`, render: `historias/render.cjs`).
+
+Pack de 4 agentes (lead magnet principal): `pack-agentes/` (LEEME.md). Se entrega como `guias/Pack-Agentes-Claude-FunnelsLabs.zip` y su guía PDF. Si cambias algo en `pack-agentes/`, vuelve a generar el zip y el PDF.

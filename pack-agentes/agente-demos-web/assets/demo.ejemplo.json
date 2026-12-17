@@ -1,0 +1,24 @@
+{
+  "negocio": "Clínica Aurora",
+  "nicho": "Odontología",
+  "ciudad": "Medellín",
+  "titular": "Sonríe con confianza, sin dolor ni esperas",
+  "subtitulo": "Valoración, limpieza y diseño de sonrisa con atención cercana y citas por WhatsApp en minutos.",
+  "boton": "Agenda tu valoración",
+  "whatsapp": "573001234567",
+  "servicios": [
+    {"titulo": "Valoración inicial", "texto": "Revisamos tu caso y te explicamos las opciones con claridad."},
+    {"titulo": "Limpieza y salud oral", "texto": "Cuidado preventivo para mantener tus dientes sanos."},
+    {"titulo": "Diseño de sonrisa", "texto": "Tratamientos estéticos planeados a tu medida."},
+    {"titulo": "Ortodoncia", "texto": "Alineación con un plan simple y controles periódicos."}
+  ],
+  "diferenciales": ["Atención rápida por WhatsApp", "Plan de tratamiento claro desde la primera cita", "Recordatorios para que no pierdas tu cita"],
+  "pasos": ["Escríbenos por WhatsApp", "Elige el día y la hora", "Ven a tu valoración"],
+  "horario": "Lunes a sábado, 8 a. m. – 6 p. m.",
+  "direccion": "Medellín, Colombia",
+  "agencia": "Tu Agencia",
+  "cta_titulo": "¿Listo para agendar tu valoración?",
+  "cta_texto": "Escríbenos por WhatsApp y te respondemos hoy.",
+  "fuente": "Montserrat",
+  "colores": {"fondo": "#FFFFFF", "texto": "#12263A", "acento": "#2E9E8F", "texto_sobre_acento": "#FFFFFF", "acento2": "#F6D9C4"}
+}
