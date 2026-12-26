@@ -6,7 +6,7 @@
 <title>Áurea Dental Studio · Bogotá</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Jost:wght@200;300;400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --ink:#16130F;--ink-2:#1E1A15;--cream:#EEE7DC;--cream-2:#E5DCCD;--paper:#F6F1E9;
@@ -65,23 +65,50 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;hei
 nav .btn{padding:9px 16px;font-size:12px}
 @media(max-width:860px){.nav-links{display:none}}
 
-/* 1 Hero a sangre */
-.hero{position:relative;height:min(820px,calc(100vh - 100px));min-height:600px;overflow:hidden}
-.hero .ph{position:absolute;inset:0}
-.hero .veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,19,15,.0) 25%,rgba(238,231,220,.0) 45%,rgba(238,231,220,.88) 62%,rgba(238,231,220,.96))}
-.hero-copy{position:absolute;right:6vw;top:50%;transform:translateY(-50%);width:min(520px,88vw);color:var(--tl)}
-.hero-copy h1{font-size:clamp(48px,5.4vw,84px)}
-.hero-copy p.lead{font-size:16px;color:var(--ml);margin:22px 0 28px;max-width:380px}
-.hero-ctas{display:flex;gap:10px;flex-wrap:wrap}
-.proof{display:flex;align-items:center;gap:12px;font-size:12px;color:var(--ml);margin-top:22px}
-.avs{display:flex}.avs i{width:26px;height:26px;border-radius:50%;border:2px solid var(--cream);margin-left:-7px;background:linear-gradient(135deg,#C9B79F,#9DBDB1)}.avs i:first-child{margin-left:0}.avs i:nth-child(2){background:linear-gradient(135deg,#A98F75,#E5DCCD)}.avs i:nth-child(3){background:linear-gradient(135deg,#6F8C83,#D8CDBC)}
-.stars{color:#C9A25B;letter-spacing:2px}
-.seal{position:absolute;right:4vw;top:28px;width:112px;height:112px;color:var(--tl);opacity:.8;animation:spin 26s linear infinite}
-.seal text{font:600 9.5px var(--body);letter-spacing:3px}
-.seal b{display:none}
-.since{position:absolute;right:calc(4vw + 30px);top:66px;font-family:var(--display);font-size:22px;font-weight:300;color:var(--tl)}
-.open{position:absolute;left:4vw;bottom:28px;display:flex;align-items:center;gap:12px;color:var(--td);font-size:12px}
-.open .ring{width:56px;height:56px;border-radius:50%;border:1px solid rgba(243,238,230,.5);display:flex;align-items:center;justify-content:center;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+/* 1 Portada editorial */
+.hero{position:relative;height:calc(100vh - 100px);min-height:640px;max-height:900px;overflow:hidden;background:#140F0B;color:var(--paper)}
+.hero .ph{position:absolute;inset:0;transform:scaleX(-1)}
+.hero .ph img{object-position:30% 30%}
+.hero .tint{position:absolute;inset:0;background:linear-gradient(115deg,#120D09 0%,rgba(18,13,9,.92) 22%,rgba(110,62,32,.55) 55%,rgba(196,120,64,.35) 80%,rgba(214,150,90,.25) 100%);mix-blend-mode:multiply}
+.hero .tint2{position:absolute;inset:0;background:radial-gradient(70% 90% at 85% 30%,rgba(232,170,110,.35),transparent 60%),linear-gradient(180deg,transparent 55%,rgba(18,13,9,.85) 100%)}
+.hero .grain{position:absolute;inset:-50%;opacity:.07;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:3px 3px;animation:grain 1.2s steps(4) infinite}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-2%,1%)}50%{transform:translate(1%,-2%)}75%{transform:translate(2%,2%)}100%{transform:translate(0,0)}}
+.tag{position:absolute;left:5vw;top:40px;display:flex;gap:16px;align-items:stretch}
+.tag i{width:2px;background:var(--paper);transform-origin:top;animation:barIn 1s cubic-bezier(.7,0,.2,1) .2s both}
+.tag p{font-family:var(--body);font-weight:600;font-size:clamp(15px,1.5vw,22px);line-height:1.15;letter-spacing:.02em;text-transform:uppercase;color:var(--paper)}
+.tag p span{display:block;overflow:hidden}
+.tag p span b{display:block;font-weight:600;animation:lineUp .9s cubic-bezier(.2,.7,.1,1) both}
+.tag p span:nth-child(1) b{animation-delay:.35s}.tag p span:nth-child(2) b{animation-delay:.45s}.tag p span:nth-child(3) b{animation-delay:.55s}
+@keyframes barIn{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes lineUp{from{transform:translateY(110%)}to{transform:none}}
+.mark{position:absolute;left:4.2vw;bottom:96px;font-family:'Anton',Impact,sans-serif;font-weight:400;font-size:clamp(120px,24vw,360px);line-height:.82;letter-spacing:-.01em;color:#F2ECE3;display:flex;will-change:transform}
+.mark span{display:inline-block;overflow:hidden;padding-top:.2em;margin-top:-.14em}
+.mark span b{display:inline-block;font-weight:400;animation:letterUp 1.2s cubic-bezier(.2,.8,.1,1) both}
+.mark span:nth-child(1) b{animation-delay:.5s}.mark span:nth-child(2) b{animation-delay:.58s}.mark span:nth-child(3) b{animation-delay:.66s}.mark span:nth-child(4) b{animation-delay:.74s}.mark span:nth-child(5) b{animation-delay:.82s}
+.mark sup{font-family:var(--body);font-size:.07em;font-weight:600;align-self:flex-start;margin:.3em 0 0 .15em;letter-spacing:.2em;animation:heroIn 1s ease 1.2s both}
+@keyframes letterUp{from{transform:translateY(105%)}to{transform:none}}
+.byline{position:absolute;left:5vw;bottom:62px;font-size:14px;color:#E6DCCD;animation:heroIn 1s ease 1.1s both}
+.byline b{color:#fff;font-weight:600}
+.hero-side{position:absolute;right:5vw;bottom:56px;width:min(380px,40vw);text-align:right;animation:heroIn 1.1s ease 1.2s both}
+.hero-side h1{font-family:var(--display);font-weight:300;font-size:clamp(28px,2.6vw,40px);line-height:1.08;color:#fff}
+.hero-side p{font-size:14px;color:#E6DCCD;margin:12px 0 20px}
+.hero-side .hero-ctas{justify-content:flex-end}
+.hero .btn-line{border-color:rgba(255,255,255,.4);color:#fff}
+.hero .proof{justify-content:flex-end;color:#E6DCCD;margin-top:16px}
+.hero .avs i{border-color:#2A1D14}
+.open{position:absolute;right:5vw;top:40px;display:flex;align-items:center;gap:12px;color:#F2ECE3;font-size:12px;animation:heroIn 1s ease .8s both}
+.open .ring{width:52px;height:52px;border-radius:50%;border:1px solid rgba(243,238,230,.5);display:flex;align-items:center;justify-content:center;font-size:9px;letter-spacing:.1em;text-transform:uppercase}
+.scroll-cue{position:absolute;left:50%;bottom:22px;width:1px;height:34px;background:rgba(255,255,255,.25);overflow:hidden}
+.scroll-cue::after{content:"";position:absolute;left:0;top:-34px;width:1px;height:34px;background:#fff;animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{to{top:34px}}
+@media(max-width:860px){.mark{bottom:auto;top:30%;font-size:31vw}.tag{top:28px}.hero-side{left:5vw;right:5vw;width:auto;text-align:left;bottom:40px}.hero-side .hero-ctas,.hero .proof{justify-content:flex-start}.byline{display:none}.open{display:none}}
+/* Cinta en movimiento */
+.marquee{background:var(--paper);color:var(--tl);overflow:hidden;border-bottom:1px solid var(--ll);padding:20px 0}
+.marquee .track{display:flex;width:max-content;animation:mq 32s linear infinite}
+.marquee span{font-family:'Anton',Impact,sans-serif;font-size:clamp(34px,4vw,60px);line-height:1;letter-spacing:.01em;text-transform:uppercase;padding-right:40px;white-space:nowrap}
+.marquee span em{font-style:normal;color:transparent;-webkit-text-stroke:1px var(--tl)}
+.marquee span i{display:inline-block;width:.45em;height:.45em;border-radius:50%;background:var(--accent);margin:0 .5em;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media(max-width:860px){.hero .veil{background:linear-gradient(180deg,rgba(22,19,15,0) 30%,rgba(238,231,220,.94) 58%)}.hero-copy{top:auto;bottom:40px;transform:none;left:6vw;right:6vw;width:auto}.seal,.since{display:none}.hero{min-height:760px}}
 
@@ -350,20 +377,23 @@ window.WHATSAPP = "573000000000";
 <!-- 1 HERO -->
 <section class="hero" id="inicio">
   <div class="ph" data-foto="hero"><span class="lab">Foto principal</span></div>
-  <div class="veil"></div>
-  <svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="c" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#c">ODONTOLOGÍA SIN MIEDO · BOGOTÁ · </textPath></text></svg>
-  <div class="since">2011</div>
-  <div class="hero-copy">
-    <h1>Sonríe sin miedo.<br>Respira tranquilo.</h1>
-    <p class="lead">Deja los nervios en la puerta. Aquí nadie te apura: te explicamos todo antes de empezar y no sientes dolor.</p>
-    <div class="hero-ctas">
-      <a href="#cita" data-agenda class="btn btn-dark">Agenda tu valoración <span class="arrow">→</span></a>
-      <a href="#tratamientos" class="btn btn-line">Ver tratamientos</a>
-    </div>
-    <div class="proof"><div class="avs"><i></i><i></i><i></i></div><span><span class="stars">★★★★★</span> 4,9 de 1.180 pacientes en Google</span></div>
-  </div>
+  <div class="tint"></div><div class="tint2"></div><div class="grain" aria-hidden="true"></div>
+  <div class="tag"><i></i><p><span><b>Odontología</b></span><span><b>estética</b></span><span><b>sin miedo</b></span></p></div>
   <div class="open"><span class="ring">Abierto</span>Hoy hasta las 7 p. m.</div>
+  <div class="mark" aria-label="Áurea"><span><b>Á</b></span><span><b>U</b></span><span><b>R</b></span><span><b>E</b></span><span><b>A</b></span><sup>DENTAL</sup></div>
+  <p class="byline">Clínica dental en <b>Chicó, Bogotá</b> · desde 2011</p>
+  <div class="hero-side">
+    <h1>Sonríe sin miedo.<br>Respira tranquilo.</h1>
+    <p>Te explicamos todo antes de empezar y no sientes dolor.</p>
+    <div class="hero-ctas">
+      <a href="#cita" data-agenda class="btn btn-light">Agenda tu valoración <span class="arrow">→</span></a>
+      <a href="#tratamientos" class="btn btn-line">Tratamientos</a>
+    </div>
+    <div class="proof"><div class="avs"><i></i><i></i><i></i></div><span><span class="stars">★★★★★</span> 4,9 de 1.180 pacientes</span></div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
 </section>
+<div class="marquee" aria-hidden="true"><div class="track"><span>Valoración<i></i><em>Limpieza</em><i></i>Blanqueamiento<i></i><em>Alineadores</em><i></i>Implantes<i></i><em>Sin dolor</em><i></i></span><span>Valoración<i></i><em>Limpieza</em><i></i>Blanqueamiento<i></i><em>Alineadores</em><i></i>Implantes<i></i><em>Sin dolor</em><i></i></span><span>Valoración<i></i><em>Limpieza</em><i></i>Blanqueamiento<i></i><em>Alineadores</em><i></i>Implantes<i></i><em>Sin dolor</em><i></i></span><span>Valoración<i></i><em>Limpieza</em><i></i>Blanqueamiento<i></i><em>Alineadores</em><i></i>Implantes<i></i><em>Sin dolor</em><i></i></span></div></div>
 
 <!-- 2 LO QUE PODEMOS HACER POR TI -->
 <section class="offer">
@@ -676,9 +706,13 @@ window.WHATSAPP = "573000000000";
       else io2.observe(el);});
   } else watch.forEach(function(el){el.classList.add('in');});
   /* Parallax suave en fotos */
-  var pars=[].slice.call(document.querySelectorAll('.oc .ph,.tech .ph,.find .ph,.shop .ph,.hero .ph'));
+  var pars=[].slice.call(document.querySelectorAll('.oc .ph,.tech .ph,.find .ph,.shop .ph'));
   function para(){var vh=innerHeight;pars.forEach(function(el){var r=el.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var img=el.querySelector('img');if(!img)return;var k=((r.top+r.height/2)-vh/2)/vh;img.style.translate='0 '+(k*-6).toFixed(2)+'%';});}
   if(!reduce){addEventListener('scroll',function(){requestAnimationFrame(para);},{passive:true});para();}
+  /* Portada: la palabra y la foto se mueven al hacer scroll */
+  var mk=document.querySelector('.mark'),hp=document.querySelector('.hero .ph'),bl=document.querySelector('.byline');
+  function heroScroll(){var y=Math.min(scrollY,900);if(mk)mk.style.transform='translateY('+(y*0.3)+'px)';if(bl)bl.style.opacity=Math.max(0,1-y/160);if(hp)hp.style.transform='scaleX(-1) scale('+(1+y/2500)+')';}
+  if(!reduce){addEventListener('scroll',function(){requestAnimationFrame(heroScroll);},{passive:true});}
   /* Inclinación 3D de la tarjeta regalo */
   var gc=document.querySelector('.gcard');
   if(gc&&!reduce){gc.addEventListener('mousemove',function(e){var r=gc.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;gc.style.transform='rotateY('+((x-.5)*16)+'deg) rotateX('+((.5-y)*12)+'deg)';gc.style.setProperty('--mx',x*100+'%');gc.style.setProperty('--my',y*100+'%');});gc.addEventListener('mouseleave',function(){gc.style.transform='';});}
